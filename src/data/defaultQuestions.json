@@ -1,0 +1,3285 @@
+[
+  {
+    "id": "min_自然_1_8280",
+    "question": "英語で「多角形」という意味がある、/コンピュータグラフィックスにおいて立体形状を描画する際に用いられる図形のことを何というでしょう？",
+    "answers": [
+      "ポリゴン"
+    ],
+    "display_answer": "ポリゴン",
+    "reading": "ポリゴン",
+    "slash_index": 17,
+    "genre": "自然科学",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (自然科学（上級）)",
+    "note": "ポリゴン\nです。\nポリゴンは英語でPolygonで「多角形」という意味がある言葉です。\n\n↑ ポリゴンを使った格闘ゲーム\n問題文にあるようにコンピュータグラフィックスにおいて立体形状を描画する際に用いられる図形のことを言い、3DCG制作現場...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_2_136",
+    "question": "生物の細胞内にある「リボ核酸」を、アルファベット3文字の略称で/何というでしょう？",
+    "answers": [
+      "RNA"
+    ],
+    "display_answer": "RNA",
+    "reading": "RNA",
+    "slash_index": 31,
+    "genre": "自然科学",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (自然科学（上級）)",
+    "note": "RNA\nです。\n\nRNAは、「リボ核酸」のことでリボースを糖成分とする核酸のことです。\nアデニン、グアニン、シトシン、ウラシルの四種の塩基を含んでます。\nまた、DNAはデオキシリボ核酸を鋳型として合成されていて、その遺伝情報の伝達やタンパク...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_3_6183",
+    "question": "特に0の周囲のものはマクローリン展開とも呼ばれる、/数学において、滑らかな関数をその導関数の値とxの冪乗を用いた級数によって近似する手法を、イギリスの数学者の名から何展開というでしょう？",
+    "answers": [
+      "テイラー展開"
+    ],
+    "display_answer": "テイラー展開",
+    "reading": "テイラー展開",
+    "slash_index": 25,
+    "genre": "自然科学",
+    "difficulty": "A",
+    "accuracy_rate": 43,
+    "source": "mininome (自然科学（上級）)",
+    "note": "テイラー展開\nです。\nテイラー展開は、数学において関数のある一点での導関数の値から計算される項の無限和として関数を表したものです。\nそのような級数を得ることをテイラー展開と言います。\nイギリスの数学者ブルック•テイラーによって1715年に導...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_4_3924",
+    "question": "タンパク質を構成するアミノ酸のうち「分岐鎖アミノ酸」と総称される3つとは、/ロイシン、イソロイシンと何でしょう？",
+    "answers": [
+      "バリン"
+    ],
+    "display_answer": "バリン",
+    "reading": "バリン",
+    "slash_index": 37,
+    "genre": "自然科学",
+    "difficulty": "A",
+    "accuracy_rate": 41,
+    "source": "mininome (自然科学（上級）)",
+    "note": "バリン\nです。\nタンパク質を構成するアミノ酸のうち「分岐鎖アミノ酸」と総称される3つとは、ロイシン、イソロイシン、バリンの3つです。\nちなみにバリンを多く含む食品は、カッテージチーズ、魚、鶏肉、牛肉などがあります。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_5_5827",
+    "question": "日本語では「化学的酸素要求量」などといい、/主に水質汚染の程度を調べる指標として用いられる、水中の被酸化性物質を酸化剤で酸化する際に必要になる酸素の量のことをアルファベット3文字で何というでしょう？",
+    "answers": [
+      "COD"
+    ],
+    "display_answer": "COD",
+    "reading": "COD",
+    "slash_index": 21,
+    "genre": "自然科学",
+    "difficulty": "S",
+    "accuracy_rate": 40,
+    "source": "mininome (自然科学（上級）)",
+    "note": "COD\nです。\n日本語では化学的酸素要求量といい、問題文のように主に水質汚染の程度を調べる指標として用いられる、水中の被酸化性物質を酸化剤で酸化する際に必要になる酸素の量のことを言います。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_6_6431",
+    "question": "発明者とされるポルトガルの数学者ペドロ・ヌネシュのラテン語名が訛ったのがその名の由来とされ、/物の外径や内径を測る時などに用いられる、2つの定規が組み合わさったような構造の測定器具は何でしょう？",
+    "answers": [
+      "ノギス"
+    ],
+    "display_answer": "ノギス",
+    "reading": "ノギス",
+    "slash_index": 46,
+    "genre": "自然科学",
+    "difficulty": "S",
+    "accuracy_rate": 36,
+    "source": "mininome (自然科学（上級）)",
+    "note": "ノギス\nです。\n\nノギスは物の外径や内径を測る時などに用いられる、2つの定規が組み合わさったような構造の測定器具のことを言います。\nノギスは基本的には手のひらサイズの「物の長さ」や「太さ」を手軽に精度よく測ることに使われます。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_7_2638",
+    "question": "生物の進化の過程に存在したと考えられているものの、/化石などの証拠が見つかっていない生物のことを、「失われた鎖の環」を意味する英語から何というでしょう？",
+    "answers": [
+      "ミッシングリング"
+    ],
+    "display_answer": "ミッシングリング",
+    "reading": "ミッシングリング",
+    "slash_index": 25,
+    "genre": "自然科学",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (自然科学（上級）)",
+    "note": "ミッシングリング\nです。\nミッシングリングは、問題文にあるように生物の進化の過程に存在したと考えられているものの、化石などの証拠が見つかっていない生物のことを言います。\n別名で「失われた環」とも言われてます。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_8_3488",
+    "question": "カンガルーなど有袋類のメスに見られる、/育児をするための袋を日本語で何というでしょう？",
+    "answers": [
+      "育児嚢"
+    ],
+    "display_answer": "育児嚢",
+    "reading": "育児嚢",
+    "slash_index": 19,
+    "genre": "自然科学",
+    "difficulty": "S",
+    "accuracy_rate": 33,
+    "source": "mininome (自然科学（上級）)",
+    "note": "育児嚢（いくじのう）\nです。\n\n育児嚢は、カンガルーなど有袋類のメスに見られる、育児をするための袋のことを言います。\nちなみにタツノオトシゴはオスが子育てするための袋を持っています。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_9_2794",
+    "question": "「紫外線防御指数」とも呼ばれ、/日焼け止め化粧品のパッケージに表示されている、紫外線B波をどの程度防止できるかを示した指数をアルファベット3文字で何というでしょう？",
+    "answers": [
+      "SPF"
+    ],
+    "display_answer": "SPF",
+    "reading": "SPF",
+    "slash_index": 15,
+    "genre": "自然科学",
+    "difficulty": "S",
+    "accuracy_rate": 31,
+    "source": "mininome (自然科学（上級）)",
+    "note": "SPF\nです。\nSPFは、問題文にあるように「紫外線防御指数」とも呼ばれ、日焼け止め化粧品のパッケージに表示されている、紫外線B波をどの程度防止できるかを示した指数のことを言います。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_10_6434",
+    "question": "アメリカのシューメーカー夫妻や日本の板垣公一、/百武裕司などが知られる、未知の彗星の発見を目的として天体観測を行う天文家のことを英語で何というでしょう？",
+    "answers": [
+      "コメットハンター"
+    ],
+    "display_answer": "コメットハンター",
+    "reading": "コメットハンター",
+    "slash_index": 23,
+    "genre": "自然科学",
+    "difficulty": "S",
+    "accuracy_rate": 25,
+    "source": "mininome (自然科学（上級）)",
+    "note": "コメットハンター\nです。\nコメットハンターは未知の彗星の発見を目的として天体観測を行う天文家のことを言います。\n18世紀ごろから何個も発見した天文家が登場して、本業ではなくアマチュアな天文学者も多く登場しています。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_11_5557",
+    "question": "1940年にエドウィン・マクミランとフィリップ・アベルソンにより、/ウランに中性子を照射することで発見・生成され、海王星にちなんで命名された、原子番号93、元素記号Npの元素は何でしょう？",
+    "answers": [
+      "ネプツニウム"
+    ],
+    "display_answer": "ネプツニウム",
+    "reading": "ネプツニウム",
+    "slash_index": 33,
+    "genre": "自然科学",
+    "difficulty": "S",
+    "accuracy_rate": 24,
+    "source": "mininome (自然科学（上級）)",
+    "note": "ネプツニウム\nです。\nネプツニウムは、原子番号93、元素記号Npの元素です。\n1940年にエドウィン・マクミランとフィリップ・アベルソンにより、ウランに中性子を照射することで発見・生成され、海王星にちなんで命名されました。\nネプツニウムは最...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_12_5778",
+    "question": "その名はギリシャ語の「バラ色」という意味の言葉を語源とする、/原子番号45、元素記号Rhの元素は何でしょう？",
+    "answers": [
+      "ロジウム"
+    ],
+    "display_answer": "ロジウム",
+    "reading": "ロジウム",
+    "slash_index": 30,
+    "genre": "自然科学",
+    "difficulty": "S",
+    "accuracy_rate": 24,
+    "source": "mininome (自然科学（上級）)",
+    "note": "ロジウム\nです。\nロジウムは原子番号45、元素記号Rhの元素です。\n白金族元素の1つで貴金属にも分類されてます。\nまた、レアメタルと呼ばれる天然の産出量が少ない金属の1つです。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_13_480",
+    "question": "1992年には木村資生が日本人として初めて受賞している、/イギリス王立協会が優れた業績を挙げた生物学者に授与する賞を、あるイギリスの博物学者の名前から何というでしょう？",
+    "answers": [
+      "ダーウィン・メダル"
+    ],
+    "display_answer": "ダーウィン・メダル",
+    "reading": "ダーウィン・メダル",
+    "slash_index": 28,
+    "genre": "自然科学",
+    "difficulty": "S",
+    "accuracy_rate": 23,
+    "source": "mininome (自然科学（上級）)",
+    "note": "ダーウィン・メダル\nです。\nダーウィン・メダルは問題文にあるように木村資生（きむらもとお）が日本人として初めて受賞している、イギリス王立協会が優れた業績を挙げた生物学者に授与する賞です。\nイギリスの博物学者チャールズ•ダーウィンの名前から来...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_14_7252",
+    "question": "厚生労働省の定義によると、/感染症の「細菌性赤痢」「腸チフス」「コレラ」は、いずれも何類感染症にあたるでしょう？",
+    "answers": [
+      "3類感染症"
+    ],
+    "display_answer": "3類感染症",
+    "reading": "3類感染症",
+    "slash_index": 13,
+    "genre": "自然科学",
+    "difficulty": "S",
+    "accuracy_rate": 23,
+    "source": "mininome (自然科学（上級）)",
+    "note": "3類感染症\nです。\n3類感染症は感染症の「細菌性赤痢」「腸チフス」「コレラ」があてはまるものです。\nちなみに新型コロナウイルスは、現在2類感染症で今後5類感染症に引き下げられる可能性があります。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_15_9942",
+    "question": "2016年のノーベル生理学・医学賞の受賞者である、/オートファジーの研究で知られる東京工業大学の栄誉教授は誰でしょう？",
+    "answers": [
+      "大隅良典"
+    ],
+    "display_answer": "大隅良典",
+    "reading": "大隅良典",
+    "slash_index": 25,
+    "genre": "自然科学",
+    "difficulty": "S",
+    "accuracy_rate": 23,
+    "source": "mininome (自然科学（上級）)",
+    "note": "大隅良典（おおすみよしのり）\nです。\n大隅良典さんは1945年生まれのオートファジーの研究で知られる東京工業大学の栄誉教授です。\n2016年にノーベル生理学賞•医学賞を受賞してます。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_16_6840",
+    "question": "19歳の時にコンパスと定規のみで正17角/形の作図が可能であることを発見したドイツの数学者は誰でしょう？",
+    "answers": [
+      "ガウス"
+    ],
+    "display_answer": "ガウス",
+    "reading": "ガウス",
+    "slash_index": 20,
+    "genre": "自然科学",
+    "difficulty": "S",
+    "accuracy_rate": 21,
+    "source": "mininome (自然科学（上級）)",
+    "note": "（カール・フリードリヒ・）ガウス\nです。\n\n画像参照はこちら\nガウスは1777年生まれのドイツの数学者です。\nドイツ近代数学のほとんどに影響を与えた人物で、18世紀のオイラーに並んで数学の二大巨人の一人と言われることもあります。\nガウス関数...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_17_784",
+    "question": "世界で最も北に分布するペンギンである、/赤道直下のエクアドル領の島々に生息するペンギンの一種は何ペンギンでしょう？",
+    "answers": [
+      "ガラパゴスペンギン"
+    ],
+    "display_answer": "ガラパゴスペンギン",
+    "reading": "ガラパゴスペンギン",
+    "slash_index": 19,
+    "genre": "自然科学",
+    "difficulty": "S",
+    "accuracy_rate": 21,
+    "source": "mininome (自然科学（上級）)",
+    "note": "ガラパゴスペンギン\n正解はガラパコスペンギンです。\n\n画像参考はこちら\nガラパコスペンギンは、ペンギンの中で最も北に分布するペンギンです。\nまた、ガラパコス諸島のみの固有種のペンギンです。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_18_3136",
+    "question": "この方法が採られた例としてラフレシアやノグチゲラが挙げられる、/生物の学名を決める際に特定の人物の名前を含めることを漢字2文字で何というでしょう？",
+    "answers": [
+      "献名"
+    ],
+    "display_answer": "献名",
+    "reading": "献名",
+    "slash_index": 31,
+    "genre": "自然科学",
+    "difficulty": "S",
+    "accuracy_rate": 15,
+    "source": "mininome (自然科学（上級）)",
+    "note": "献名（けんめい）\nです。\n献名は問題文にあるように生物の学名を決める際に特定の人物の名前を含めることを言います。\nラフレシアやノグチゲラ、オニヤンマなどがあります。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_19_9356",
+    "question": "コンピュータの回路設計などに応用される、/真と偽だけを対象とした代数系のことを、著書『思考の法則に関する研究』の中で提唱した数学者から「何代数」というでしょう？",
+    "answers": [
+      "ブール代数"
+    ],
+    "display_answer": "ブール代数",
+    "reading": "ブール代数",
+    "slash_index": 20,
+    "genre": "自然科学",
+    "difficulty": "S",
+    "accuracy_rate": 13,
+    "source": "mininome (自然科学（上級）)",
+    "note": "ブール代数\nです。\nブール代数は問題文にあるように真と偽だけを対象とした代数系を、著書『思考の法則に関する研究』の中で提唱したジョージ•ブールから名付けられた代数です。\n現実に使われる応用例は組み合わせ回路などがあります。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_20_6243",
+    "question": "日本中の電波時計などに向けて日本標準時を電波で送信している無線局のことを、/そのコールサインからアルファベット3文字で何と呼ぶでしょう？",
+    "answers": [
+      "JJY"
+    ],
+    "display_answer": "JJY",
+    "reading": "JJY",
+    "slash_index": 37,
+    "genre": "自然科学",
+    "difficulty": "S",
+    "accuracy_rate": 12,
+    "source": "mininome (自然科学（上級）)",
+    "note": "JJY\nです。\nJJYは日本中の電波時計などに向けて日本標準時を電波で送信している無線局のことを言います。\n総務省所管の国立研究開発法人情報通信研究機構が運用しています。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_1_1513",
+    "question": "その形がある鳥の鉤爪を連想させることから名付けられた、/唐辛子の品種は何でしょう？",
+    "answers": [
+      "鷹の爪"
+    ],
+    "display_answer": "鷹の爪",
+    "reading": "鷹の爪",
+    "slash_index": 27,
+    "genre": "自然科学",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (自然科学（初級）)",
+    "note": "鷹の爪（たかのつめ）\nです。\n\n鷹の爪は唐辛子の品種で、日本ではなじみのある唐辛子です。\nその形が鷹の鉤爪を連想させることから名付けられてます。\n害虫退治にも使えます。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_2_3783",
+    "question": "ギリシャ語で「小さなライオン」という意味を持つ、/アフリカ大陸に多く生息し体の色を変化させることができる爬虫類といえば何でしょう？",
+    "answers": [
+      "カメレオン"
+    ],
+    "display_answer": "カメレオン",
+    "reading": "カメレオン",
+    "slash_index": 24,
+    "genre": "自然科学",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (自然科学（初級）)",
+    "note": "カメレオン\nです。\n\nカメレオンは爬虫類の一種で、体の色を変化させることができる生き物です。\n問題文にあるようにギリシャ語で「小さなライオン」という意味を持ちます。\nアフリカ大陸やインドなどのアジアに多く生息しています。\nまた、カメレオンの...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_3_6861",
+    "question": "ここが震えることによって耳小骨に音が伝わる、/人間の中耳と外耳の境目にある薄い膜を何というでしょう？",
+    "answers": [
+      "鼓膜"
+    ],
+    "display_answer": "鼓膜",
+    "reading": "鼓膜",
+    "slash_index": 22,
+    "genre": "自然科学",
+    "difficulty": "C",
+    "accuracy_rate": 84,
+    "source": "mininome (自然科学（初級）)",
+    "note": "鼓膜（こまく）\nです。\n鼓膜は人の耳にある薄い膜のことです。\n鼓膜が震えることによって音が伝わっています。\n鼓膜は耳にとって大きな役割をもっています。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_4_6001",
+    "question": "送信機を意味する「トランスミッター」と受信機を意味する「レシーバー」を合成したものである、主に近距離での無線通信に用いられる送信・受信機能を兼ね備えた無線機のことを指す/言葉は何でしょう？",
+    "answers": [
+      "トランシーバー"
+    ],
+    "display_answer": "トランシーバー",
+    "reading": "トランシーバー",
+    "slash_index": 84,
+    "genre": "自然科学",
+    "difficulty": "C",
+    "accuracy_rate": 82,
+    "source": "mininome (自然科学（初級）)",
+    "note": "トランシーバー\nです。\n\nトランシーバーは、主に近距離での無線通信に用いられる送信・受信機能を兼ね備えた無線機のことです。\nTRXと略されます。\n目的として離れた場所にいる相手とコミュニケーションを取るための機器で、警備の仕事など様々な場面...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_5_1821",
+    "question": "自動車などのタコメーターで、/エンジンの回転数の限界に近い領域のことを、一般的に使われている色から何ゾーンというでしょう？",
+    "answers": [
+      "レッドゾーン"
+    ],
+    "display_answer": "レッドゾーン",
+    "reading": "レッドゾーン",
+    "slash_index": 14,
+    "genre": "自然科学",
+    "difficulty": "C",
+    "accuracy_rate": 81,
+    "source": "mininome (自然科学（初級）)",
+    "note": "レッドゾーン\nです。\nレッドゾーンは自動車などのタコメーターで、エンジンの回転数の限界に近い領域のことをいいます。\n転じて比喩として危険度が高い状態を表す言葉としても使われてます。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_6_3927",
+    "question": "最近では「高度障害」といわれることもある、/山に登るなどして低酸素状態に置かれたときに、吐き気や頭痛などの症状が出る症候群を「何病」というでしょう？",
+    "answers": [
+      "高山病"
+    ],
+    "display_answer": "高山病",
+    "reading": "高山病",
+    "slash_index": 21,
+    "genre": "自然科学",
+    "difficulty": "C",
+    "accuracy_rate": 80,
+    "source": "mininome (自然科学（初級）)",
+    "note": "高山病\nです。\n高山病は、問題文にあるように山に登るなどして低酸素状態に置かれたときに、体が環境に慣れることができず、吐き気や頭痛などの症状が出ることをいいます。\n高山病の初期症状（吐き気や頭痛、不眠）などが現れたら登るのをストップして水分...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_7_848",
+    "question": "理科の実験などで行われる、/固体が混合した液体や気体を、紙などの小さな穴がたくさんあいたものに通すことで、固体とそれ以外とを分離する操作のことを何というでしょう？",
+    "answers": [
+      "ろ過"
+    ],
+    "display_answer": "ろ過",
+    "reading": "ろ過",
+    "slash_index": 13,
+    "genre": "自然科学",
+    "difficulty": "C",
+    "accuracy_rate": 79,
+    "source": "mininome (自然科学（初級）)",
+    "note": "ろ過\nです。\nろ過は、問題文にあるように固体が混合した液体や気体を、紙などの小さな穴がたくさんあいたものに通すことで、固体とそれ以外とを分離する操作のことをいいます。\n漢字では【濾過】と書きます。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_8_449",
+    "question": "出会った人に対し恋愛感情を持ちや/すくなる効果のことを一般に「何効果」というでしょう？",
+    "answers": [
+      "吊り橋効果"
+    ],
+    "display_answer": "吊り橋効果",
+    "reading": "吊り橋効果",
+    "slash_index": 16,
+    "genre": "自然科学",
+    "difficulty": "C",
+    "accuracy_rate": 78,
+    "source": "mininome (自然科学（初級）)",
+    "note": "吊り橋効果（つりばしこうか）\nです。\n吊り橋効果は、心理学の実験で吊り橋の上のような不安や恐怖を強く感じる場所で出会った人に対し、恋愛感情を抱きやすくな現象のことをいいます。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_9_3524",
+    "question": "コンピュータプログラムの誤りや欠陥のことを、/「虫」を意味する英語を使って一般に何というでしょう？",
+    "answers": [
+      "バグ"
+    ],
+    "display_answer": "バグ",
+    "reading": "バグ",
+    "slash_index": 22,
+    "genre": "自然科学",
+    "difficulty": "C",
+    "accuracy_rate": 77,
+    "source": "mininome (自然科学（初級）)",
+    "note": "バグ\nです。\n\nバグは、コンピュータプログラムの誤りや欠陥のことをいいます。\n上記イラストのように画面が変になってしまうことを「バグが起こす」と表現することもあります。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_10_2176",
+    "question": "パソコンの表計算ソフトにおける1つのマス目のことを、/「小部屋」を意味する英語で何というでしょう？",
+    "answers": [
+      "セル"
+    ],
+    "display_answer": "セル",
+    "reading": "セル",
+    "slash_index": 26,
+    "genre": "自然科学",
+    "difficulty": "C",
+    "accuracy_rate": 77,
+    "source": "mininome (自然科学（初級）)",
+    "note": "セル\nです。\nセルは問題文にあるようにExcelを代表とするパソコンの表計算ソフトにおける1つのマス目のことをいいます。\n一番小さな単位になってます。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_11_5034",
+    "question": "フグの中でも最も美味しいとされることから「フグの王様」とも呼ばれる、/胸びれの近くに黒い斑点模様を持つフグの一種を和名で何というでしょう？",
+    "answers": [
+      "トラフグ"
+    ],
+    "display_answer": "トラフグ",
+    "reading": "トラフグ",
+    "slash_index": 34,
+    "genre": "自然科学",
+    "difficulty": "C",
+    "accuracy_rate": 74,
+    "source": "mininome (自然科学（初級）)",
+    "note": "トラフグ\nです。\n\nトラフグは、フグの一種で、最も美味しいとされることから「フグの王様」とも呼ばれる魚で。\nフグの中では一番の高級魚とされています。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_12_7907",
+    "question": "漢字では「鳩尾」と表記する、/人間の腹の中央上方部にある窪んだ部位のことを何というでしょう？",
+    "answers": [
+      "みぞおち"
+    ],
+    "display_answer": "みぞおち",
+    "reading": "みぞおち",
+    "slash_index": 14,
+    "genre": "自然科学",
+    "difficulty": "C",
+    "accuracy_rate": 72,
+    "source": "mininome (自然科学（初級）)",
+    "note": "みぞおち\nです。\nみぞおちは、問題文にあるように人間の腹の中央上方部にある窪んだ部位のことをいいます。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_13_1741",
+    "question": "漢字では「鑢」と表記する、/荒い目の付いた表面で工作物を削るための道具は何でしょう？",
+    "answers": [
+      "やすり"
+    ],
+    "display_answer": "やすり",
+    "reading": "やすり",
+    "slash_index": 13,
+    "genre": "自然科学",
+    "difficulty": "B",
+    "accuracy_rate": 64,
+    "source": "mininome (自然科学（初級）)",
+    "note": "やすり\nです。\n\nやすりは、荒い目の付いた表面で工作物を削るための道具のことをいいます。\n用途によって紙やすりや金属やすりなど様々な種類のやすりがあります。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_14_3672",
+    "question": "オーストラリア東部に生息する、/水かきとくちばしを持ち、卵を産む哺乳類は何でしょう？",
+    "answers": [
+      "カモノハシ"
+    ],
+    "display_answer": "カモノハシ",
+    "reading": "カモノハシ",
+    "slash_index": 15,
+    "genre": "自然科学",
+    "difficulty": "B",
+    "accuracy_rate": 63,
+    "source": "mininome (自然科学（初級）)",
+    "note": "カモノハシ\nです。\n\nカモノハシはオーストラリア東部に生息する、水かきとくちばしを持つ哺乳類です。\nしかし哺乳類でありながら卵を産む珍しい生物でもあります。\nまた、カモノハシはオーストラリア国外から持ち出しが出来ないため日本で見ることはでき...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_15_5269",
+    "question": "漢字では「霙」と書く、/雨まじりに降る雪のことを何というでしょう？",
+    "answers": [
+      "みぞれ"
+    ],
+    "display_answer": "みぞれ",
+    "reading": "みぞれ",
+    "slash_index": 11,
+    "genre": "自然科学",
+    "difficulty": "B",
+    "accuracy_rate": 60,
+    "source": "mininome (自然科学（初級）)",
+    "note": "みぞれ\nです。\nみぞれは、雨まじりに降る雪のことをいいます。\nちなみに雨かんむりのつく漢字は霙の他にこのようなものがあります。\n\n\n\n霧\nきり\n\n\n靄\nもや\n\n\n霜\nしも\n\n\n雹\nひょう\n\n\n雫\nしずく",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_16_1543",
+    "question": "あかつき、大久保、白鳳など/の品種がある、バラ科の果物は何でしょう？",
+    "answers": [
+      "桃"
+    ],
+    "display_answer": "桃",
+    "reading": "桃",
+    "slash_index": 13,
+    "genre": "自然科学",
+    "difficulty": "B",
+    "accuracy_rate": 57,
+    "source": "mininome (自然科学（初級）)",
+    "note": "桃\nです。\n\n桃は、バラ科の果物になります。\nちなみに桃の生産量日本一の都道府県は山梨県になります。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_17_5328",
+    "question": "陶磁器で有名なジョサイア・ウェッジウッドを祖父に持つ、/『種の起源』などの著書で知られるイギリスの生物学者は誰でしょう？",
+    "answers": [
+      "ダーウィン"
+    ],
+    "display_answer": "ダーウィン",
+    "reading": "ダーウィン",
+    "slash_index": 27,
+    "genre": "自然科学",
+    "difficulty": "B",
+    "accuracy_rate": 56,
+    "source": "mininome (自然科学（初級）)",
+    "note": "（チャールズ・）ダーウィン\nです。\n\nダーウィンは、『種の起源』や『進化論』などで知られるイギリスの生物学です。\nダーウィンの進化論などのきっかけを与えた島は、ガラパゴス諸島で現在世界遺産になってます。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_18_7973",
+    "question": "気象庁が発表する情報で、/注意報、警報よりもさらに警戒すべき度合いが高い、数十年に1度の甚大な被害が予想される気象現象について発令されるものを何というでしょう？",
+    "answers": [
+      "特別警報"
+    ],
+    "display_answer": "特別警報",
+    "reading": "特別警報",
+    "slash_index": 12,
+    "genre": "自然科学",
+    "difficulty": "A",
+    "accuracy_rate": 53,
+    "source": "mininome (自然科学（初級）)",
+    "note": "特別警報\nです。\n特別警報は、問題文にあるように気象庁が発表する情報で、注意報、警報よりもさらに警戒すべき、数十年に1度の甚大な被害が予想される状態のことをいいます。\n気象では平成25年から運用が開始されています。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_19_9210",
+    "question": "かつて等間隔に結び目を作ったロープを使い、船が結び目何個分だけ進んだかを基準としてその速さを測っていたことから、英語で「結び目」という意味がある、/船や航空機などの速さを表すのに使われる単位は何でしょう？",
+    "answers": [
+      "ノット"
+    ],
+    "display_answer": "ノット",
+    "reading": "ノット",
+    "slash_index": 73,
+    "genre": "自然科学",
+    "difficulty": "A",
+    "accuracy_rate": 52,
+    "source": "mininome (自然科学（初級）)",
+    "note": "ノット\nです。\nノットは船や航空機などの速さを表すのに使われる単位のことをいいます。\n1ノットは1時間に1海里進む速さをいいます。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_自然_20_1479",
+    "question": "気象庁の定義によると「真冬日」とは、/一日の最高気温が摂氏何度未満の日をいうでしょう？",
+    "answers": [
+      "摂氏0度未満"
+    ],
+    "display_answer": "摂氏0度未満",
+    "reading": "摂氏0度未満",
+    "slash_index": 18,
+    "genre": "自然科学",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (自然科学（初級）)",
+    "note": "摂氏0度未満\n正解は0度未満です。\n「真冬日」とは、一日の最高気温が摂氏0度未満の日をいいます。\nちなみに一日の最低気温が0度未満の日を「冬日」といいます。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_1_1907",
+    "question": "漢字では「鈍」と書く、/切れ味の鈍い刀や意気地のない人を指していうかな4文字の言葉は何でしょう？",
+    "answers": [
+      "なまくら"
+    ],
+    "display_answer": "なまくら",
+    "reading": "なまくら",
+    "slash_index": 11,
+    "genre": "文学・ことば",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (文学・ことば（上級）)",
+    "note": "なまくら\nです。\nなまくらは問題文にあるように切れ味の鈍い刀や意気地のない人のことを指す言葉です。\nまた、問題文以外の意味では「腕前が未熟であること」やそのさまや人のことを指すこともあります。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_2_6227",
+    "question": "空想科学小説を「SF小説」というときの「SF」とは、/何という英語を略したものでしょう？",
+    "answers": [
+      "サイエンス・フィクション"
+    ],
+    "display_answer": "サイエンス・フィクション",
+    "reading": "サイエンス・フィクション",
+    "slash_index": 26,
+    "genre": "文学・ことば",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (文学・ことば（上級）)",
+    "note": "サイエンス・フィクション\n正解は、サイエンス・フィクションです。\n「SF小説」などの「SF」は、サイエンス・フィクションの略になります。\nちなみに「SF小説」は、科学的な空想にもとづいたフィクションの総称のことを良い、日本にもたくさんのSF...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_3_9652",
+    "question": "思いがけない幸運のことを、/にんべんの漢字を2つ使った二字熟語で何というでしょう？",
+    "answers": [
+      "僥倖"
+    ],
+    "display_answer": "僥倖",
+    "reading": "僥倖",
+    "slash_index": 13,
+    "genre": "文学・ことば",
+    "difficulty": "A",
+    "accuracy_rate": 48,
+    "source": "mininome (文学・ことば（上級）)",
+    "note": "僥倖（ぎょうこう）\n正解は、僥倖です。\n僥倖は問題文にありますように思いがけない幸運のこと意味する熟語です。\n問題文以外の意味では幸福を願い待つことの意味も持っています。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_4_5479",
+    "question": "当事者には大きなできごとであっても外部にはそれほど影響のない騒ぎのことを、/ある食器を使った表現で「何の中の嵐」というでしょう？",
+    "answers": [
+      "コップの中の嵐"
+    ],
+    "display_answer": "コップの中の嵐",
+    "reading": "コップの中の嵐",
+    "slash_index": 37,
+    "genre": "文学・ことば",
+    "difficulty": "A",
+    "accuracy_rate": 46,
+    "source": "mininome (文学・ことば（上級）)",
+    "note": "コップの中の嵐\nです。\nコップの中の嵐は問題文にあるように当事者には大きなできごとであっても外部にはそれほど影響のない騒ぎのことを意味する言葉です。\n語源は、W・Bバーナードの劇の題名「A Storm in a Teacup」だと言われてま...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_5_8281",
+    "question": "激しい恋をすることは「身を焦がす」といいますが、/結婚して家庭を持つことは「身をどうする」というでしょう？",
+    "answers": [
+      "身を固める"
+    ],
+    "display_answer": "身を固める",
+    "reading": "身を固める",
+    "slash_index": 24,
+    "genre": "文学・ことば",
+    "difficulty": "A",
+    "accuracy_rate": 45,
+    "source": "mininome (文学・ことば（上級）)",
+    "note": "身を固める\nです。\n身を固めるは結婚して家庭を持つことを意味する言葉です。\n「身」を使った言葉はたくさんあります。\n一部言葉を紹介します。\n身が入る→一生懸命になる。真剣になる。\n身に沁みる→しみじみと深く感じること。\n身を立てる→立身出世...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_6_8098",
+    "question": "人を巧みに操るための嘘や偽りのことを、/「手」という漢字を2回使った四字熟語で何というでしょう？",
+    "answers": [
+      "手練手管"
+    ],
+    "display_answer": "手練手管",
+    "reading": "手練手管",
+    "slash_index": 19,
+    "genre": "文学・ことば",
+    "difficulty": "A",
+    "accuracy_rate": 43,
+    "source": "mininome (文学・ことば（上級）)",
+    "note": "手練手管（てれんてくだ）\nです。\n手練手管は、思うままに人を繰りだます方法や技術のことをいいます。なのであの手この手と、人をだます手法や方法のことをいいます。\n「手練」、「手管」の熟語はどちらも人をだます手段や方法のことを意味しています。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_7_8934",
+    "question": "身長の低い人がお尻を振りながら急ぎ足で歩く様子を、/ある鳥を用いたことわざで「何の火事見舞い」というでしょう？",
+    "answers": [
+      "家鴨の火事見舞い"
+    ],
+    "display_answer": "家鴨の火事見舞い",
+    "reading": "家鴨の火事見舞い",
+    "slash_index": 25,
+    "genre": "文学・ことば",
+    "difficulty": "A",
+    "accuracy_rate": 42,
+    "source": "mininome (文学・ことば（上級）)",
+    "note": "家鴨の火事見舞い（あひるのかじみまい）\nです。\n家鴨の火事見舞いとは問題文ににあるように身長の低い人がお尻を振りながら急ぎ足で歩く様子をたとえた言葉です。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_8_3060",
+    "question": "ことわざで、/調和していなかったり筋が通らなかったりすることを「木に何を接ぐ」というでしょう？",
+    "answers": [
+      "木に竹を接ぐ"
+    ],
+    "display_answer": "木に竹を接ぐ",
+    "reading": "木に竹を接ぐ",
+    "slash_index": 6,
+    "genre": "文学・ことば",
+    "difficulty": "A",
+    "accuracy_rate": 41,
+    "source": "mininome (文学・ことば（上級）)",
+    "note": "木に竹を接ぐ\nです。\n木に竹を接ぐは、木と竹のように性質の異なったものを接ぎ合わせることで、転じて前後のつじつまが合わないこと、不調和のこと、つり合いのとれないことのたとえのことをいいます。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_9_5754",
+    "question": "元々は胃の消化不良で胃液がのどに上がってくることを指す/言葉で、不平不満や恨みなどが解消されて気が晴れることを「これが下がる」というのは何でしょう？",
+    "answers": [
+      "溜飲が下がる"
+    ],
+    "display_answer": "溜飲が下がる",
+    "reading": "溜飲が下がる",
+    "slash_index": 27,
+    "genre": "文学・ことば",
+    "difficulty": "A",
+    "accuracy_rate": 41,
+    "source": "mininome (文学・ことば（上級）)",
+    "note": "溜飲が下がる（りゅういんがさがる）\nです。\n溜飲が下がるは、問題文にあるように元々は胃の消化不良で胃液がのどに上がってくることを指す言葉で、不平不満、恨みなどの胸のつかえがおりて、気が晴れることを指します。\n溜飲が下がるの「溜」は、水がした...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_10_2505",
+    "question": "慣用句「男は度胸、/女は愛嬌」に続く言葉は「坊主は何」でしょう？",
+    "answers": [
+      "お経"
+    ],
+    "display_answer": "お経",
+    "reading": "お経",
+    "slash_index": 9,
+    "genre": "文学・ことば",
+    "difficulty": "A",
+    "accuracy_rate": 41,
+    "source": "mininome (文学・ことば（上級）)",
+    "note": "お経\nです。\n「男は度胸、女は愛嬌、坊主はお経」は、\n男にとって大切なものは、どんなことに対しても、心が落ち着いていて、恐ろしさを感じない精神力であり、女にとって大切なものは、どんな人に対しても、愛想がよくかわいらしい振る舞いができるという...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_11_9374",
+    "question": "ミステリー作品において、/現場に赴くことなく事件を推理・解決する探偵のことを、ある物に腰をおろしたまま事件を解いてしまうというところから俗に何探偵というでしょう？",
+    "answers": [
+      "安楽椅子探偵"
+    ],
+    "display_answer": "安楽椅子探偵",
+    "reading": "安楽椅子探偵",
+    "slash_index": 12,
+    "genre": "文学・ことば",
+    "difficulty": "S",
+    "accuracy_rate": 40,
+    "source": "mininome (文学・ことば（上級）)",
+    "note": "安楽椅子探偵（あんらくいすたんてい）\nです。\n安楽椅子探偵は、問題文にあるようにミステリー作品において、現場に赴くことなく事件を推理・解決する探偵のことを指します。\n\n代表的な安楽椅子探偵は、『思考機械』シリーズのオーガスタス・S・F・X・...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_12_5110",
+    "question": "古い日本語で「ましら/」と呼ばれる動物は何でしょう？",
+    "answers": [
+      "猿"
+    ],
+    "display_answer": "猿",
+    "reading": "猿",
+    "slash_index": 10,
+    "genre": "文学・ことば",
+    "difficulty": "S",
+    "accuracy_rate": 40,
+    "source": "mininome (文学・ことば（上級）)",
+    "note": "猿\nです。\n\n古い日本語で「ましら」と呼ばれる動物は猿です。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_13_6580",
+    "question": "地図の種類を表す英単語で、/1枚の地図は「マップ」といいますが、地図帳は何というでしょう？",
+    "answers": [
+      "アトラス"
+    ],
+    "display_answer": "アトラス",
+    "reading": "アトラス",
+    "slash_index": 13,
+    "genre": "文学・ことば",
+    "difficulty": "S",
+    "accuracy_rate": 36,
+    "source": "mininome (文学・ことば（上級）)",
+    "note": "アトラス\nです。\n\n問題文にあるように1枚の地図は「マップ」（Map）といいますが、地図帳のことをアトラス（Atlas）といいます。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_14_9430",
+    "question": "彼の墓には「書いた 愛した 生きた」と刻まれている、/代表作に『パルムの僧院』や『赤と黒』があるフランスの小説家は誰でしょう？",
+    "answers": [
+      "スタンダール"
+    ],
+    "display_answer": "スタンダール",
+    "reading": "スタンダール",
+    "slash_index": 26,
+    "genre": "文学・ことば",
+    "difficulty": "S",
+    "accuracy_rate": 35,
+    "source": "mininome (文学・ことば（上級）)",
+    "note": "スタンダール\nです。\n\nスタンダールは1783年生まれのフランスの小説家で、ロマン主義、写実主義を代表する人物です。\n代表作に1822年に発表した『恋愛論』、1830年の『赤と黒』、1839年の『パルムの僧院』があります。\n問題文にあるよう...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_15_8845",
+    "question": "気の利かない人や物分かりの悪い人のことを、/「木」という漢字を用いた三字熟語で何というでしょう？",
+    "answers": [
+      "唐変木"
+    ],
+    "display_answer": "唐変木",
+    "reading": "唐変木",
+    "slash_index": 21,
+    "genre": "文学・ことば",
+    "difficulty": "S",
+    "accuracy_rate": 34,
+    "source": "mininome (文学・ことば（上級）)",
+    "note": "唐変木（とうへんぼく）\nです。\n唐変木は問題文にあるように気の利かない人や物分かりの悪い人のことを指す言葉です。\n似たような言葉で、『朴念仁』があります。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_16_9076",
+    "question": "芸能人では能町みね子ややくみつる、/デーモン閣下に代表される、相撲を好んで見る人のことを、「角」という漢字を使った3文字熟語で何というでしょう？",
+    "answers": [
+      "好角家"
+    ],
+    "display_answer": "好角家",
+    "reading": "好角家",
+    "slash_index": 17,
+    "genre": "文学・ことば",
+    "difficulty": "S",
+    "accuracy_rate": 34,
+    "source": "mininome (文学・ことば（上級）)",
+    "note": "好角家（こうかくか）\nです。\n好角家は、相撲を好んで見る人のことを指す言葉です。\n\nちなみに『好〇家』とつく言葉は他にもあり、ものずきな人という意味の『好事家』があります。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_17_1714",
+    "question": "童謡『赤とんぼ』の作詞者で、/詩の世界では北原白秋とともに「白露時代」と称された近代日本の詩人は誰でしょう？",
+    "answers": [
+      "三木露風"
+    ],
+    "display_answer": "三木露風",
+    "reading": "三木露風",
+    "slash_index": 14,
+    "genre": "文学・ことば",
+    "difficulty": "S",
+    "accuracy_rate": 28,
+    "source": "mininome (文学・ことば（上級）)",
+    "note": "三木露風（みきろふう）\nです。\n\n三木露風は、詩人、童謡作家、歌人、随筆家で童謡『赤とんぼ』の作詞者としても有名です。\n詩の世界では北原白秋とともに「白露時代」を築いた人物でもあります。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_18_9283",
+    "question": "慣用句で、怒りや決意などで目を大きく見開/くことを、目尻を表す言葉を用いて「何を決する」というでしょう？",
+    "answers": [
+      "眦を決する"
+    ],
+    "display_answer": "眦を決する",
+    "reading": "眦を決する",
+    "slash_index": 20,
+    "genre": "文学・ことば",
+    "difficulty": "S",
+    "accuracy_rate": 27,
+    "source": "mininome (文学・ことば（上級）)",
+    "note": "眦を決する（まなじりをけっする）\n正解は、眦を決するです。\n眦を決するは、問題文にあるように怒りや決意などで目を大きく見開くことを指す言葉を言います。\nちなみに「眦」を使った慣用句は他に、満足して笑みをうかべるという意味の眦を下げるという言...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_19_2491",
+    "question": "尾崎紅葉の小説『金色夜叉』で、/許嫁の鴫沢宮を金の力で奪われ、復讐のために高利貸しになる主人公の男の名前は何でしょう？",
+    "answers": [
+      "間貫一"
+    ],
+    "display_answer": "間貫一",
+    "reading": "間貫一",
+    "slash_index": 15,
+    "genre": "文学・ことば",
+    "difficulty": "S",
+    "accuracy_rate": 25,
+    "source": "mininome (文学・ことば（上級）)",
+    "note": "間貫一（はざまかんいち）\nです。\n間貫一は、尾崎紅葉の小説『金色夜叉』に登場する主人公の名前です。\n問題文にあるように許嫁の鴫沢宮を金の力で奪われ、復讐のために高利貸しになる男として描かれています。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_20_4217",
+    "question": "1947年にノーベル文学賞を受賞した、/『贋金つくり』『狭き門』などの代表作があるフランスの小説家は誰でしょう？",
+    "answers": [
+      "ジッド"
+    ],
+    "display_answer": "ジッド",
+    "reading": "ジッド",
+    "slash_index": 19,
+    "genre": "文学・ことば",
+    "difficulty": "S",
+    "accuracy_rate": 25,
+    "source": "mininome (文学・ことば（上級）)",
+    "note": "（アンドレ・）ジッド\n正解はアンドレ・ジッドです。\nアンドレ・ジッドはフランスの小説家で、問題文にあるように1947年にノーベル文学賞を受賞した、『贋金つくり』『狭き門』などの代表作がある人物です。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_1_5480",
+    "question": "昔話『桃太郎』では、/桃太郎が動物たちを仲間にするために与えている、岡山名物として知られる食べ物は何でしょう？",
+    "answers": [
+      "きびだんご"
+    ],
+    "display_answer": "きびだんご",
+    "reading": "きびだんご",
+    "slash_index": 10,
+    "genre": "文学・ことば",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (文学・ことば（初級）)",
+    "note": "きびだんご\nです。\n\n👆　桃太郎はきびだんごで動物を仲間にすることができました。\nきびだんごは、「きび」を使って作られた団子のことです。\n昔話『桃太郎』では「キビ」という植物の粉で作られています。\nちなみに現在の岡山県の名産である「きびだん...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_2_7919",
+    "question": "不運や災難が続けて降りかか/ることを「泣きっ面に何」というでしょう？",
+    "answers": [
+      "泣きっ面に蜂"
+    ],
+    "display_answer": "泣きっ面に蜂",
+    "reading": "泣きっ面に蜂",
+    "slash_index": 13,
+    "genre": "文学・ことば",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (文学・ことば（初級）)",
+    "note": "泣きっ面に蜂\nです。\n\n泣きっ面に蜂は、泣いている顔をさらに蜂が刺すこと。\nつまり問題文にあるように不運や災難が続けて降りかかることのたとえをいいます。\nちなみに当たり目に祟り目（あたりめにたたりめ）・恥の上塗りなどが泣きっ面に蜂のように不...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_3_3237",
+    "question": "「台風」「電球」「知識」などの言葉の前に共通して付き、それらの小規模なものを指す/漢字1文字は何でしょう？",
+    "answers": [
+      "豆"
+    ],
+    "display_answer": "豆",
+    "reading": "豆",
+    "slash_index": 40,
+    "genre": "文学・ことば",
+    "difficulty": "C",
+    "accuracy_rate": 90,
+    "source": "mininome (文学・ことば（初級）)",
+    "note": "豆\nです。\n「台風」「電球」「知識」などの前に「豆」がつくことで、それらの小規模なものを指すことばになります。ちなみにこの3つの言葉は以下の意味になります。\n豆台風：大きさが非常に小さい台風のこと\n豆電球：小型の電球のこと\n豆知識：ちょっと...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_4_2113",
+    "question": "読売新聞の記者・川本信正が、/宮本武蔵の著書名からヒントを得て考案したといわれる、「オリンピック」の訳語として用いられる漢字2文字の言葉は何でしょう？",
+    "answers": [
+      "五輪"
+    ],
+    "display_answer": "五輪",
+    "reading": "五輪",
+    "slash_index": 14,
+    "genre": "文学・ことば",
+    "difficulty": "C",
+    "accuracy_rate": 88,
+    "source": "mininome (文学・ことば（初級）)",
+    "note": "五輪\nです。\n問題文にあるようにオリンピックの訳語として使われる「五輪」は、”読売新聞の記者・川本信正が、宮本武蔵の著書名からヒントを得て考案したといわれています。\n\n👆五輪の由来になった『五輪書』\nちなみに宮本武蔵の著書『五輪書』は、地の...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_5_9759",
+    "question": "ことわざで、/好都合なことが重なることを「鴨が何をしょってくる」というでしょう？",
+    "answers": [
+      "鴨が葱をしょってくる"
+    ],
+    "display_answer": "鴨が葱をしょってくる",
+    "reading": "鴨が葱をしょってくる",
+    "slash_index": 6,
+    "genre": "文学・ことば",
+    "difficulty": "C",
+    "accuracy_rate": 88,
+    "source": "mininome (文学・ことば（初級）)",
+    "note": "鴨が葱をしょってくる（かもがねぎをしょってくる）\nです。\n\n鴨が葱をしょってくるは、問題文ににあるように好都合なことが重なることを意味することわざです。\nことわざの由来は、鴨肉と葱は相性が良く、鴨鍋には欠かせないため鴨が葱を背負ってやってく...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_6_6126",
+    "question": "比較にならない正反対の物事のたとえと/して「鍋蓋」や「月」と比べられる爬虫類といえば何でしょう？",
+    "answers": [
+      "すっぽん"
+    ],
+    "display_answer": "すっぽん",
+    "reading": "すっぽん",
+    "slash_index": 18,
+    "genre": "文学・ことば",
+    "difficulty": "C",
+    "accuracy_rate": 87,
+    "source": "mininome (文学・ことば（初級）)",
+    "note": "すっぽん\nです。\n\nすっぽんはカメの一種です。\n問題文にでてくる\n「鍋蓋とすっぽん」\n「月とすっぽん」はどちらも正反対の物事のたとえとして使われています。\n\n👆　月とすっぽんのたとえ\nどちらも丸いですが比較にならないほどその違いは大きいです...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_7_6934",
+    "question": "ドイツ語で「Dienstag」、/中国語で「星期二」、英語で「Tuesday」といえば何曜日のことでしょう？",
+    "answers": [
+      "火曜日"
+    ],
+    "display_answer": "火曜日",
+    "reading": "火曜日",
+    "slash_index": 16,
+    "genre": "文学・ことば",
+    "difficulty": "C",
+    "accuracy_rate": 83,
+    "source": "mininome (文学・ことば（初級）)",
+    "note": "火曜日\nです。\nいずれも火曜日を表すことばになります。\n各言葉の曜日を表す言葉は以下になります。\n\n\n\n曜日/言葉\n英語\n中国語\nドイツ語\n\n\n月曜日\nMondey\n星期一\nMontag\n\n\n火曜日\nTuesday\n星期二\nDienstag...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_8_5278",
+    "question": "「親譲りの無鉄砲で小供の時から損ばかりしている。」という書き出しで始まる、/愛媛県松山市の学校を舞台にした夏目漱石の小説は何でしょう？",
+    "answers": [
+      "『坊ちゃん』"
+    ],
+    "display_answer": "『坊ちゃん』",
+    "reading": "『坊ちゃん』",
+    "slash_index": 37,
+    "genre": "文学・ことば",
+    "difficulty": "C",
+    "accuracy_rate": 81,
+    "source": "mininome (文学・ことば（初級）)",
+    "note": "『坊ちゃん』\nです。\n『坊っちゃん』は、夏目漱石による小説です。\n問題文にあるように「親譲りの無鉄砲で小供の時から損ばかりしている。」という書き出しで始まります。\n愛媛県松山市を舞台にしています。\n『坊っちゃん』は山嵐・狸・うらなり・赤シャ...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_9_2052",
+    "question": "カメラで写真を撮ることを、/光を遮る装置の名前を使って「何を切る」というでしょう？",
+    "answers": [
+      "シャッターを切る"
+    ],
+    "display_answer": "シャッターを切る",
+    "reading": "シャッターを切る",
+    "slash_index": 13,
+    "genre": "文学・ことば",
+    "difficulty": "C",
+    "accuracy_rate": 79,
+    "source": "mininome (文学・ことば（初級）)",
+    "note": "シャッターを切る\nです。\n\n問題文にあるようにカメラで写真を撮ることを、光を遮る装置の名前を使ってシャッターを切るといいます。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_10_3939",
+    "question": "ドナルド・キーンが『No Longer Human』という題で英訳した、/太宰治の代表作は何でしょう？",
+    "answers": [
+      "『人間失格』"
+    ],
+    "display_answer": "『人間失格』",
+    "reading": "『人間失格』",
+    "slash_index": 36,
+    "genre": "文学・ことば",
+    "difficulty": "C",
+    "accuracy_rate": 76,
+    "source": "mininome (文学・ことば（初級）)",
+    "note": "『人間失格』\nです。\n『人間失格』は1948年に発表した太宰治の代表作です。\n\n👆　『人間失格』を書いた太宰治\n『ヴィヨンの妻』『走れメロス』『斜陽』と同じような代表作になります。\n『恥の多い生涯を送って来ました』という書き出しも有名な作品...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_11_134",
+    "question": "日本語では「擬音語」や「擬態語」などと呼ばれる、/「ざあざあ」「きらきら」などのように実際の音や様子を真似た言葉のことをフランス語での総称で何というでしょう？",
+    "answers": [
+      "オノマトペ"
+    ],
+    "display_answer": "オノマトペ",
+    "reading": "オノマトペ",
+    "slash_index": 24,
+    "genre": "文学・ことば",
+    "difficulty": "C",
+    "accuracy_rate": 71,
+    "source": "mininome (文学・ことば（初級）)",
+    "note": "オノマトペ\nです。\nオノマトペは、問題文にあるように日本語では「擬音語」や「擬態語」などと呼ばれる、「ざあざあ」「きらきら」などのように実際の音や様子を真似た言葉のことをいいます。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_12_9473",
+    "question": "「高速道路で加速車線から本線にうつること」や「別々に/行動していた人が落ち合うこと」に共通して使われる漢字2文字の言葉は何でしょう？",
+    "answers": [
+      "合流"
+    ],
+    "display_answer": "合流",
+    "reading": "合流",
+    "slash_index": 26,
+    "genre": "文学・ことば",
+    "difficulty": "B",
+    "accuracy_rate": 61,
+    "source": "mininome (文学・ことば（初級）)",
+    "note": "合流\nです。\n「高速道路で加速車線から本線にうつること」\n「別々に行動していた人が落ち合うこと」\nに共通して使われる漢字2文字のことばは「合流」になります。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_13_1337",
+    "question": "慣用句で、数量や程度の差がきわめて僅かな様子を、/1枚の紙の厚さほどしかないということにたとえて漢字3文字で何というでしょう？",
+    "answers": [
+      "紙一重"
+    ],
+    "display_answer": "紙一重",
+    "reading": "紙一重",
+    "slash_index": 24,
+    "genre": "文学・ことば",
+    "difficulty": "B",
+    "accuracy_rate": 67,
+    "source": "mininome (文学・ことば（初級）)",
+    "note": "紙一重（かみひとえ）\nです。\n紙一重は、問題文にあるように数量や程度の差がきわめて僅かな様子を、1枚の紙の厚さほどしかないということにたとえた言葉になります。\n「紙一重の差で負けた。」などで使われます。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_14_6245",
+    "question": "本来は金属製品全般のことを指す/英語で、現在は主にコンピュータのシステムを構成する機器のことを、プログラムなどを指す「ソフトウェア」に対して何というでしょう？",
+    "answers": [
+      "ハードウェア"
+    ],
+    "display_answer": "ハードウェア",
+    "reading": "ハードウェア",
+    "slash_index": 15,
+    "genre": "文学・ことば",
+    "difficulty": "B",
+    "accuracy_rate": 66,
+    "source": "mininome (文学・ことば（初級）)",
+    "note": "ハードウェア\nです。\nハードウェアは、主にコンピュータなどのシステムにおいて、機械・装置・設備・部品などの物理的な構成要素のことをいいます。\n対比の言葉は、「ソフトウェア」です。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_15_8351",
+    "question": "「アラサー」や「アラフォー」などという時の「アラ」とは、/何という英単語の略でしょう？",
+    "answers": [
+      "Around"
+    ],
+    "display_answer": "Around",
+    "reading": "Around",
+    "slash_index": 28,
+    "genre": "文学・ことば",
+    "difficulty": "B",
+    "accuracy_rate": 66,
+    "source": "mininome (文学・ことば（初級）)",
+    "note": "Around(アラウンド）\n(アラウンド）です。\n「アラサー」や「アラフォー」などという時の「アラ」は、Around(アラウンド）の略になります。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_16_884",
+    "question": "日本語の文語文法で「ナ行変格活用」をする2つの動詞とは、/「死ぬ」と何でしょう？",
+    "answers": [
+      "住ぬ/去ぬ（いる）"
+    ],
+    "display_answer": "住ぬ/去ぬ（いる）",
+    "reading": "住ぬ/去ぬ（いる）",
+    "slash_index": 28,
+    "genre": "文学・ことば",
+    "difficulty": "B",
+    "accuracy_rate": 63,
+    "source": "mininome (文学・ことば（初級）)",
+    "note": "住ぬ/去ぬ（いる）\n正解はいぬです。\n本語の文語文法で「ナ行変格活用」をする2つの動詞は、「死ぬ」と「いぬ」の2つになります。\nちなみに日本語の文語文法で変格活用の動詞はこちらになります。\n\n\n\nカ行変格活用\n「来」\n\n\nサ行変格活用\n「す...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_17_5373",
+    "question": "仕事やスポーツなどのキャリアにおける空白期間のことを、/「空欄」を意味する英単語に由来する言葉で何というでしょう？",
+    "answers": [
+      "ブランク"
+    ],
+    "display_answer": "ブランク",
+    "reading": "ブランク",
+    "slash_index": 27,
+    "genre": "文学・ことば",
+    "difficulty": "B",
+    "accuracy_rate": 61,
+    "source": "mininome (文学・ことば（初級）)",
+    "note": "ブランク\nです。\n問題文にあるように仕事やスポーツなどのキャリアにおける空白期間のことを、ブランクといいます。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_18_7190",
+    "question": "スポーツのバスケットボールのことを、/日本語では漢字2字で何と表記するでしょう？",
+    "answers": [
+      "籠球"
+    ],
+    "display_answer": "籠球",
+    "reading": "籠球",
+    "slash_index": 18,
+    "genre": "文学・ことば",
+    "difficulty": "A",
+    "accuracy_rate": 54,
+    "source": "mininome (文学・ことば（初級）)",
+    "note": "籠球（ろうきゅう）\nです。\nバスケットボールのことを、日本語では籠球といいます。\nちなみに有名なスポーツの漢字は、下記になります。\nサッカー　→　蹴球（しゅうきゅう）\nソフトボール　→　塁球（るいきゅう）\nテニス　→　庭球　（ていきゅう）\n...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_19_6166",
+    "question": "小さな違いはあるものの、/大体は同じであるということを、「大」と「小」という漢字を使った四字熟語で何というでしょう？",
+    "answers": [
+      "大同小異"
+    ],
+    "display_answer": "大同小異",
+    "reading": "大同小異",
+    "slash_index": 12,
+    "genre": "文学・ことば",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (文学・ことば（初級）)",
+    "note": "大同小異\nです。\n大同小異は、小さな違いはあるものの、大体は同じであるということを意味する四字熟語になります。\nちなみに「大」と「小」を使った四字熟語は大同小異の他、大器小用があります。\n大器小用：大人物につまらない仕事をさせること。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_文学_20_6176",
+    "question": "ドラマ版の主題歌は柴咲コウの『かたちあるもの』、/映画版の主題歌は平井堅の『瞳をとじて』であった、主人公・松本朔太郎と廣瀬亜紀の恋愛と、亜紀の死を描いた、片山恭一の小説は何でしょう？",
+    "answers": [
+      "『世界の中心で愛を叫ぶ』"
+    ],
+    "display_answer": "『世界の中心で愛を叫ぶ』",
+    "reading": "『世界の中心で愛を叫ぶ』",
+    "slash_index": 24,
+    "genre": "文学・ことば",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (文学・ことば（初級）)",
+    "note": "『世界の中心で愛を叫ぶ』\nです。\n『世界の中心で愛を叫ぶ』は主人公・松本朔太郎と廣瀬亜紀の恋愛と、亜紀の死を描いた、片山恭一の小説です。\nドラマ版と映画版もあり、どちらも大ヒットしました。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_1_7672",
+    "question": "天皇が観戦する武道やスポーツの試合のことを、/「天」という字を使って「何試合」というでしょう？",
+    "answers": [
+      "天覧試合"
+    ],
+    "display_answer": "天覧試合",
+    "reading": "天覧試合",
+    "slash_index": 22,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（中級〜上級）)",
+    "note": "天覧試合\n正解は、天覧試合です。\n天覧試合は、問題文にあるように天皇が観戦する武道やスポーツの試合のことをいいます。\n今まで天覧試合があった競技は、相撲・武道・プロ野球・サッカー・ボクシングなどがあります。\nちなみに皇族が観戦する試合のこと...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_2_5137",
+    "question": "ゴルフで、主にバンカーからボールを打/ち出すために使う「SW」と表記されるクラブは何でしょう？",
+    "answers": [
+      "サンドウェッジ"
+    ],
+    "display_answer": "サンドウェッジ",
+    "reading": "サンドウェッジ",
+    "slash_index": 18,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（中級〜上級）)",
+    "note": "サンドウェッジ\nです。\nサンドウェッジは、主にバンカーからボールを打ち出すために使う「SW」と表記されるクラブのことをいいます。\nちなみにゴルフクラブには、用途によって使われるクラブが異なります。\n細かい種類はありますが、今回は4種類紹介し...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_3_161",
+    "question": "背中合わせに体育座りをする2人の男女のシルエットを図案化した「OMINI」というロゴマークを使用している、/イタリアのスポーツ用品ブランドは何でしょう？",
+    "answers": [
+      "kappa"
+    ],
+    "display_answer": "kappa",
+    "reading": "kappa",
+    "slash_index": 53,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（中級〜上級）)",
+    "note": "kappa（カッパ）\n正解はKappaです。\nKappaはイタリアのスポーツ用品専門ブランドです。\nブランド名は、ギリシャ文字のK（カッパ）からきています。\n問題文にあるように背中合わせに体育座りをする2人の男女のシルエットを図案化した「O...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_4_8814",
+    "question": "2008年に当時の横浜ベイスターズで、/2011年に福岡ソフトバンクホークスでそれぞれ首位打者を獲得し、日本プロ野球史上2人目のセ・パ両リーグで首位打者となった選手は誰でしょう？",
+    "answers": [
+      "内川聖一"
+    ],
+    "display_answer": "内川聖一",
+    "reading": "内川聖一",
+    "slash_index": 19,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（中級〜上級）)",
+    "note": "内川聖一（うちかわせいいち）\n選手です。\n大分県大分市出身のプロ野球選手で2022年に引退したプロ野球選手で、引退前はヤクルトスワローズに所属していました。\n以前は横浜ベイスターズ・福岡ソフトバンクホークスに所属しており、2008年・201...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_5_4068",
+    "question": "100kmマラソンでは10時間以内、/フルマラソンでは2時間10分以内に完走することをともに何というでしょう？",
+    "answers": [
+      "サブテン"
+    ],
+    "display_answer": "サブテン",
+    "reading": "サブテン",
+    "slash_index": 18,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（中級〜上級）)",
+    "note": "サブテン\nです。\n\nサブテンは以下の記録で走った選手のことをいいます。\n・市民ランナーが100kmマラソンでは10時間以内のタイムで走ること。\n・男子フルマラソンで2時間10分以内のタイムで走ること。\nちなみに歴代の日本人でサブテンランナー...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_6_6415",
+    "question": "相手が掴んだ白石の数が奇数か偶数かを当てる、/囲碁の互先の対局で先手と後手を決める方法を何というでしょう？",
+    "answers": [
+      "ニギリ"
+    ],
+    "display_answer": "ニギリ",
+    "reading": "ニギリ",
+    "slash_index": 22,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（中級〜上級）)",
+    "note": "ニギリ\nです。\nニギリは囲碁で相手が掴んだ白石の数が奇数か偶数かを当てる、囲碁の互先の対局で先手と後手を決める方法のことをいいます。\n囲碁はルールを知らないと良く分からないゲームかもしれません。\nただわかると面白いゲームなので是非ルールを調...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_7_1664",
+    "question": "将棋を題材にした古くからの川柳で、/「ヘボ将棋が王より可愛がる」と呼ばれる駒は何でしょう？",
+    "answers": [
+      "飛"
+    ],
+    "display_answer": "飛",
+    "reading": "飛",
+    "slash_index": 17,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（中級〜上級）)",
+    "note": "飛（ひ）\n正解が飛車です。\n\nこの川柳「ヘボ将棋が王より飛車をかわいがり」は、\n将棋において、勝敗に直接かかわる王将よりも、戦闘力の高い飛車の駒を重宝する愚かさを意味する格言で、転じて、目先の価値に囚われて、本当に大切なものを失ってしまう愚...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_8_3540",
+    "question": "2021年に行われた東京オリンピックのスケートボード女子ストリートで優勝し、/日本人として史上最年少の金メダリストとなった選手は誰でしょう？",
+    "answers": [
+      "西矢椛"
+    ],
+    "display_answer": "西矢椛",
+    "reading": "西矢椛",
+    "slash_index": 38,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（中級〜上級）)",
+    "note": "西矢椛（にしやもみじ）\nです。\n西矢椛は、2007年大阪生まれのスケートボーダです。\n2021年に行われた東京オリンピックのスケートボード女子ストリートで優勝し、13歳330日という日本人・アジア人として史上最年少での金メダリストになりまし...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_9_4721",
+    "question": "小倉百人一首の決まり字は「一/字決まり」から「何字決まり」まであるでしょう？",
+    "answers": [
+      "六字決まり"
+    ],
+    "display_answer": "六字決まり",
+    "reading": "六字決まり",
+    "slash_index": 14,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（中級〜上級）)",
+    "note": "六字決まり\nです。\n決まり字とは、小倉百人一首で札の取り合いをする時に、そこまで読まれればその札だと確定できるという部分のことを言います。\n小倉百人一首の決まり字は「一字決まり」から「六字決まり」まであり、内訳は\n一字決まり→7首\n二字決ま...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_10_9544",
+    "question": "大相撲の本場所で、/負け続けていた力士がその場所で初めて勝つことを、俗に「何が出る」というでしょう？",
+    "answers": [
+      "初日が出る"
+    ],
+    "display_answer": "初日が出る",
+    "reading": "初日が出る",
+    "slash_index": 9,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（中級〜上級）)",
+    "note": "初日が出る\nです。\n問題文にある通り初日が出るは、大相撲の本場所で、負け続けていた力士がその場所で初めて勝つことをいいます。\nまた「片目が開く」も、初日が出ると同じ意味の言葉になります。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_11_9163",
+    "question": "サッカー男子日本代表の監督を2度務め、/1998年のFIFAワールドカップでは本大会初出場を、2010年の同大会では決勝トーナメント進出をそれぞれ果たしたサッカー指導者は誰でしょう？",
+    "answers": [
+      "岡田武史"
+    ],
+    "display_answer": "岡田武史",
+    "reading": "岡田武史",
+    "slash_index": 19,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（中級〜上級）)",
+    "note": "岡田武史（おかだたけし）\nです。\n岡田武史は、元サッカー選手であり、問題文にあるようにサッカー男子日本代表の監督を2度務めた指導者です。\nサッカー男子日本代表時代では、1998年のFIFAワールドカップでは本大会初出場を、2010年の同大会...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_12_5152",
+    "question": "2004年にフェニックス・サンズの開幕メンバーに登録され、/日本人初のNBAプレイヤーとなったバスケットボール選手は誰でしょう？",
+    "answers": [
+      "田臥勇太"
+    ],
+    "display_answer": "田臥勇太",
+    "reading": "田臥勇太",
+    "slash_index": 29,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（中級〜上級）)",
+    "note": "田臥勇太（たぶせゆうた）\n正解は、田臥雄太です。\n田臥雄太は神奈川県横浜市出身のプロバスケットボール選手です。\n現在はB・LEAGUEの宇都宮ブレックスに所属しています。\n2004年にアメリカのフェニックス・サンズに所属し、日本人初のNBA...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_13_6130",
+    "question": "イギリスのゴルフ協会「R&A」が本部を置き、/「ゴルフの聖地」ともいわれている、世界最古のゴルフコースを持つゴルフ場は何でしょう？",
+    "answers": [
+      "セント・アンドリュース"
+    ],
+    "display_answer": "セント・アンドリュース",
+    "reading": "セント・アンドリュース",
+    "slash_index": 22,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（中級〜上級）)",
+    "note": "セント・アンドリュース\n正解は、セント・アンドリュースです。\nセント・アンドリュースは、問題文にあるように「ゴルフの聖地」ともいわれている、イギリスのスコットランドにある世界最古のゴルフコースを持つゴルフ場です。\nゴルファーにとって憧れのゴ...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_14_526",
+    "question": "一般に、剣道で着用する4つの/防具のうち最初に身につけるのは何でしょう？",
+    "answers": [
+      "垂れ"
+    ],
+    "display_answer": "垂れ",
+    "reading": "垂れ",
+    "slash_index": 14,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（中級〜上級）)",
+    "note": "垂れ\n剣道で着用する防具で最初に身につけるのは垂れになります。\n\n剣道の4つの防具は「面」「小手」「胴」「垂れ」になります。\nそして剣道具をつける順番は下のように\n「垂れ」→「胴」→「面」→「小手」の順番でつけます。\nそのため最初につけるの...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_15_1227",
+    "question": "ボルシア・ドルトムントとの対戦は「ルールダービー」と呼ばれる、/ゲルゼンキルヒェンをホームタウンとするドイツ・ブンデスリーガに所属するサッカークラブを一般に何というでしょう？",
+    "answers": [
+      "シャルケ04"
+    ],
+    "display_answer": "シャルケ04",
+    "reading": "シャルケ04",
+    "slash_index": 31,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（中級〜上級）)",
+    "note": "シャルケ04\nです。\nシャルケ04は問題文にあるようにゲルゼンキルヒェンをホームタウンとするドイツ・ブンデスリーガに所属するサッカークラブです。\nドルトムントとの対戦は「ルールダービー」と呼ばれます。\nまたシャルケ04はサッカー以外のチーム...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_16_1417",
+    "question": "ラグビーにおいて、/ナショナルチーム同士の国際試合のことを「何マッチ」というでしょう？",
+    "answers": [
+      "テストマッチ"
+    ],
+    "display_answer": "テストマッチ",
+    "reading": "テストマッチ",
+    "slash_index": 9,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（中級〜上級）)",
+    "note": "テストマッチ\nです。\nテストマッチは、ラグビーやクリケットにおいてのナショナルチーム同士の国際試合のことをいいます。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_17_8418",
+    "question": "アニメ版『ポケットモンスター』の主人公・サトシの名前の由来になった、/1989年に株式会社ゲームフリークを立ち上げたゲームクリエイターは誰でしょう？",
+    "answers": [
+      "田尻智"
+    ],
+    "display_answer": "田尻智",
+    "reading": "田尻智",
+    "slash_index": 34,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（中級〜上級）)",
+    "note": "田尻智（たじりさとし）\n正解は、田尻智です。\n田尻智はゲームクリエーターで、株式会社ゲームフリークの代表取締役社長であり、『ポケモンセンター』の生みの親として知られます。\n問題文にあるように『ポケットモンスター』の主人公・サトシの名前の由来...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_18_7402",
+    "question": "テニスやゴルフで、/四大大会とオリンピックをすべて制覇することを英語で何というでしょう？",
+    "answers": [
+      "ゴールデンスラム"
+    ],
+    "display_answer": "ゴールデンスラム",
+    "reading": "ゴールデンスラム",
+    "slash_index": 9,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（中級〜上級）)",
+    "note": "ゴールデンスラム\n正解は、ゴールデンスラムです。\nゴールデンスラムは、問題文にあるようにテニスやゴルフで、四大大会とオリンピックをすべて制覇することをいいます。\nちなみにテニスの四大大会は\n・全豪オープン\n・全仏オープン\n・全英オープン\n・...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_19_7497",
+    "question": "1938年秋の日本プロ野球において打率.361、/10本塁打、38打点を記録し史上初の三冠王となった、当時東京巨人軍に所属していた選手は誰でしょう？",
+    "answers": [
+      "中島治康"
+    ],
+    "display_answer": "中島治康",
+    "reading": "中島治康",
+    "slash_index": 24,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（中級〜上級）)",
+    "note": "中島治康（なかじまはるやす）\n中島治康です。\n中島治康は、1909年長野県生まれの元プロ野球選手で監督です。\n愛称は班長で、巨人の黄金時代の主軸打者としても活躍しています。\nまた、横浜ベイスターズの前身である大洋ホエールズの監督の経験もあり...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_20_9247",
+    "question": "特に革命記念日である7月11日からウランバートルで開催されるものが有名な、/ブフ、馬術、弓術の3種目が行われるモンゴルの伝統的なスポーツの祭典は何でしょう？",
+    "answers": [
+      "ナーダム"
+    ],
+    "display_answer": "ナーダム",
+    "reading": "ナーダム",
+    "slash_index": 37,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（中級〜上級）)",
+    "note": "ナーダム\nです。\nナーダムは問題文にあるようにモンゴルのスポーツで、ブフ、馬術、弓術の3種目で競われます。\n革命記念日である7月11日から13日まで、ウランバートルの中央スタジアムで開催するのも有名です。\n2010年にユネスコの無形文化遺産...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_1_7122",
+    "question": "任天堂のゲームキャラクター「マリオ」/の帽子に書かれている1文字のアルファベットは何でしょう？",
+    "answers": [
+      "M"
+    ],
+    "display_answer": "M",
+    "reading": "M",
+    "slash_index": 18,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（初級）)",
+    "note": "M\n正解は、Mです。\n\n任天堂の人気キャラクター「マリオ」の帽子に書かれている1文字のアルファベットはMです。\n\nちなみにマリオの弟の「ルイージ」の帽子に書かれている1文字のアルファベットはLです。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_2_1766",
+    "question": "バンダイナムコエンターテインメントのゲーム『パックマン』シリーズで、/主人公のパックマンの体の色は何色でしょう？",
+    "answers": [
+      "黄色"
+    ],
+    "display_answer": "黄色",
+    "reading": "黄色",
+    "slash_index": 34,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（初級）)",
+    "note": "黄色\nです。\n\nパックマンは、バンダイナムコエンターテインメントのゲーム『パックマン』シリーズに登場するキャラクターです。1980年に登場し、以後会社を代表するキャラクターになりました。\nまた、任天堂のソフトである『スマッシュブラザーズ』に...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_3_3333",
+    "question": "ボウリングのレーンの両/脇にある溝を英語で何というでしょう？",
+    "answers": [
+      "ガター"
+    ],
+    "display_answer": "ガター",
+    "reading": "ガター",
+    "slash_index": 11,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（初級）)",
+    "note": "ガター\nです。\nガターは、ボウリングのレーンの両脇にある溝のことをいいます。\n\nガターにボールが入ってしまうと、基本的には0点になります。\nボーリング初心者やお子様などは、ガターを埋めることもできます。\nボーリングはお気軽にできる運動なので...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_4_5143",
+    "question": "日本では1981年に鳥取県の皆生温泉で初めて公式大会が行われている、/水泳・自転車・ランニングの3種目を連続して行うスポーツは何でしょう？",
+    "answers": [
+      "トライアスロン"
+    ],
+    "display_answer": "トライアスロン",
+    "reading": "トライアスロン",
+    "slash_index": 34,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（初級）)",
+    "note": "トライアスロン\n正解は、トライアスロンです。\nトライアスロンは、水泳・自転車・ランニングの3種目を連続して行うスポーツです。\n\n基本的な距離（スタンダード）は水泳1,500ｍ、自転車40km、ランニング10kmになります。それ以外にも大きく...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_5_5462",
+    "question": "一般的に、柔道は一本勝負と呼ばれる試合形式ですが、/剣道は何本勝負と呼ばれる試合形式でしょう？",
+    "answers": [
+      "3"
+    ],
+    "display_answer": "3",
+    "reading": "3",
+    "slash_index": 25,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（初級）)",
+    "note": "3本勝負\n本勝負です。\n\n剣道は基本的には5分間の3本勝負になります。\n剣道の試合で勝利するためには相手より2本先取するのか、時間内に1本先取すれば勝ちになります。\nちなみに反則を2度とってしまうと、相手に1本わたってしまうので注意が必要で...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_6_7962",
+    "question": "ゲーム『マリオカート』シリーズでは対戦相手の視界を遮るアイテムとして、/『スーパーマリオ』シリーズでは水中ステージで敵として登場する、イカの姿をしたキャラクターは何でしょう？",
+    "answers": [
+      "ゲッソー"
+    ],
+    "display_answer": "ゲッソー",
+    "reading": "ゲッソー",
+    "slash_index": 35,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（初級）)",
+    "note": "ゲッソー\nです。\nゲッソーは『スーパーマリオ』シリーズに登場するイカの姿をしたキャラクターです。\n\n『マリオカート』シリーズでは、視界を遮ってくるアイテムですが、実際にプレイをすると本当に勝敗に直結するアイテムで、助かった時もやられたときも...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_7_6798",
+    "question": "シューティングゲームの中でも特に、/操作キャラクター本人の視界が画面に表示される一人称視点のゲームを総称して、アルファベット3文字の略語で何というでしょう？",
+    "answers": [
+      "FPS"
+    ],
+    "display_answer": "FPS",
+    "reading": "FPS",
+    "slash_index": 17,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（初級）)",
+    "note": "FPS\nです。\nFPSとはファーストパーソン・シューティングゲームの略で、シューティングゲームの中でも特に、操作キャラクター本人の視界が画面に表示される一人称視点のゲームのことを言います。\nFPSのゲームでの代表作はAPEX、Call of...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_8_2698",
+    "question": "その名はドイツ語で「建築基準点」を意味する言葉に由来する、/スキージャンプにおいてノーマルヒルでは90m、ラージヒルでは120mを上限とする表示点を、1文字のアルファベットを用いて「何点」というでしょう？",
+    "answers": [
+      "Ｋ点"
+    ],
+    "display_answer": "Ｋ点",
+    "reading": "Ｋ点",
+    "slash_index": 29,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（初級）)",
+    "note": "Ｋ点\n正解はK点です。\n問題文にあるようにスキージャンプにおいてノーマルヒルでは90m、ラージヒルでは120mを上限とする表示点をK点といいます。\n\nちなみにスキージャンプの種目はノーマルヒル、ラージヒル、フライングヒルなどの種類があります...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_9_134",
+    "question": "クリケットの投手とボウリン/グの選手に共通する英語の呼称は何でしょう？",
+    "answers": [
+      "ボウラー"
+    ],
+    "display_answer": "ボウラー",
+    "reading": "ボウラー",
+    "slash_index": 13,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（初級）)",
+    "note": "ボウラー\n正解は、ボウラーです。\nクリケットの投手とボウリングの選手に共通する言葉は、ボウラーになります。\nちなみにクリケットは、主にイギリスやインドで親しまれているスポーツです。\n1チームが11人の計2チームの間で行われ、直径140m程の...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_10_6547",
+    "question": "スポーツの試合開始時の先発選手のことを指す/「スタメン」とは、何という和製英語の略でしょう？",
+    "answers": [
+      "スターティングメンバー"
+    ],
+    "display_answer": "スターティングメンバー",
+    "reading": "スターティングメンバー",
+    "slash_index": 21,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（初級）)",
+    "note": "スターティングメンバー\n正解は、スターティングメンバーになります。\n問題文にあるようにスポーツの試合開始時の先発選手のことを指す「スタメン」は、スターティングメンバーの略になります。\n「スタメン」は、基本的には球技等のチーム戦スポーツの場合...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_11_4613",
+    "question": "高校時代には「ハンカチ王子」の愛称で人気を集めた、/2010年に北海道日本ハムファイターズに入団し、2021年に現役引退した元プロ野球選手は誰でしょう？",
+    "answers": [
+      "斎藤佑樹"
+    ],
+    "display_answer": "斎藤佑樹",
+    "reading": "斎藤佑樹",
+    "slash_index": 25,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（初級）)",
+    "note": "斎藤佑樹（さいとうゆうき）\nです。\n斎藤佑樹は、問題文あるように「ハンカチ王子」の愛称で人気を集めた元プロ野球選手です。\n2006年の甲子園決勝で田中将大選手との投手戦が特に有名です。\n現役時代は、北海道日本ハムファイターズで活躍し、202...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_12_9790",
+    "question": "ジョージ・ハンコックが考案した「インドア・ベースボール」を起源とする、/2021年の東京大会で野球とともに3大会ぶりにオリンピック種目に復帰した競技は何でしょう？",
+    "answers": [
+      "ソフトボール"
+    ],
+    "display_answer": "ソフトボール",
+    "reading": "ソフトボール",
+    "slash_index": 35,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（初級）)",
+    "note": "ソフトボール\nです。\n\n問題文にあるようにソフトボールはジョージ・ハンコックが考案した「インドア・ベースボール」を起源としています。\n直近では、東京オリンピックでの日本女子チームが金メダルを獲得したなどで話題になったスポーツです。\n上野由岐...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_13_2789",
+    "question": "その名は英語で「はさみ」を意味する言葉に由来する、サッカーでボールをまたぐようにして相手を惑わせるドリブルのフェイントを指す/言葉は何でしょう？",
+    "answers": [
+      "シザース"
+    ],
+    "display_answer": "シザース",
+    "reading": "シザース",
+    "slash_index": 62,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（初級）)",
+    "note": "シザース\nです。\nシザースは、サッカーでのドリブルにおけるフェイントの一つです。\n\n言葉の由来は、英語の「はさみ」からきています。\nボールを保持している時に、自分の進行方向と逆向きに移動すると守備の選手を騙すために使われるテクニックになりま...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_14_7653",
+    "question": "出生名をムンフバト・ダヴァジャルガルという、/第69代横綱を務め、大相撲史上最多となる通算45度の幕内優勝や通算最多勝利数記録を樹立したモンゴル出身の元力士は誰でしょう？",
+    "answers": [
+      "白鵬翔（はくほうしょう）"
+    ],
+    "display_answer": "白鵬翔（はくほうしょう）",
+    "reading": "白鵬翔（はくほうしょう）",
+    "slash_index": 22,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（初級）)",
+    "note": "白鵬翔（はくほうしょう）\n正解は、白鵬です。\n白鵬は、モンゴルウランバートル出身で宮城野部屋に所属した元大相撲の力士です。\n第69代横綱を務めていて、大相撲史上最多となる通算45度の幕内優勝や通算最多勝利数記録を持っています。\n2021年に...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_15_4118",
+    "question": "ゲーム「どうぶつしょうぎ」で使用される4種類の駒とは、/ライオン、ゾウ、キリンと、ニワトリに成ることができる何でしょう？",
+    "answers": [
+      "ひよこ"
+    ],
+    "display_answer": "ひよこ",
+    "reading": "ひよこ",
+    "slash_index": 27,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（初級）)",
+    "note": "ひよこ\nです。\n問題文にあるように「どうぶつしょうぎ」で使用される4種類の駒とは、ライオン、ゾウ、キリンと、ニワトリに成ることができるひよこの4種類の駒が使われます。\nちなみにどうぶつしょうぎは、3×4の盤面も使い駒の動きを簡略化した将棋で...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_16_8265",
+    "question": "本来は28枚1組の牌を使って点数合わせを行う遊びで、/現在はその牌を立てて列状に並べ、連鎖的に倒すという遊び方でも有名なのは何でしょう？",
+    "answers": [
+      "ドミノ"
+    ],
+    "display_answer": "ドミノ",
+    "reading": "ドミノ",
+    "slash_index": 26,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（初級）)",
+    "note": "ドミノ\nです。\n\nドミノは、連鎖的に倒すイメージが強いですが、実は点数合わせを行うゲームが始めになります。\nドミノを使ったゲームはトランプのようにいくつかあります。代表的な例としてセバストポリ・ファイブアップなどがあります。\nドミノにはドミ...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_17_9691",
+    "question": "プレイヤーが市長となり、/様々な手法で「シム」と呼ばれる市民が住む街を繁栄させていく、1989年に第1作が発売された都市経営シミュレーションゲームのシリーズは何でしょう？",
+    "answers": [
+      "『シムシティ』"
+    ],
+    "display_answer": "『シムシティ』",
+    "reading": "『シムシティ』",
+    "slash_index": 12,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（初級）)",
+    "note": "『シムシティ』\nです。\n『シムシティ』は、マクシス社のリアルタイム都市経営シュミレーションゲームのシリーズのことをいいます。\nプレイヤーが市長となり、様々な手法で「シム」と呼ばれる市民が住む街を繁栄させていく、1989年に第1作が発売された...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_18_6455",
+    "question": "1898年にデンマークのホルガー・ニールセンが考案した、日本語では「送球」とも呼ばれる/スポーツは何でしょう？",
+    "answers": [
+      "ハンドボール"
+    ],
+    "display_answer": "ハンドボール",
+    "reading": "ハンドボール",
+    "slash_index": 43,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（初級）)",
+    "note": "ハンドボール\n正解は、ハンドボールです。\n\nハンドボールは、日本語では「送球」とも呼ばれる7人ずつの2チームが1個のボールを手で扱い、相手のゴールに投げ入れて得点を競う球技です。\n公式戦では、屋内で行われ時間内に多くの得点を挙げた方が勝ちに...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_19_8026",
+    "question": "英語では「javelin /throw」という投てき種目は何でしょう？",
+    "answers": [
+      "やり投げ"
+    ],
+    "display_answer": "やり投げ",
+    "reading": "やり投げ",
+    "slash_index": 13,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（初級）)",
+    "note": "やり投げ\nです。\n\nやり投げは、陸上の投擲競技（投げる競技）の一つで、助走をつけて槍を遠くに投げて能力を競う競技になります。\n陸上で投擲競技は全部で4つあり、\n・やり投げ\n・砲丸投げ\n・円盤投げ\n・ハンマー投げになります。\n最近は、北口榛花...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_スポ_20_7253",
+    "question": "アルファベット2文字で「AF」と略される、/カメラに搭載されている、自動でピントをあわせる機能を何というでしょう？",
+    "answers": [
+      "オートフォーカス"
+    ],
+    "display_answer": "オートフォーカス",
+    "reading": "オートフォーカス",
+    "slash_index": 21,
+    "genre": "スポーツ・趣味",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (スポーツ・趣味（初級）)",
+    "note": "オートフォーカス\n正解は、オートフォーカスです。\nオートフォーカスはカメラに搭載されている、自動でピントをあわせる機能のことをいいます。デジタルカメラのほとんどに搭載されています。\nカメラを趣味にする時には、まず知っておくべき機能になります...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_芸術_1_8722",
+    "question": "テレビの業界用語で、/売れていない芸能人を売れている芸能人とセットで出演させることを、「束」に由来する言葉で何というでしょう？",
+    "answers": [
+      "バーター"
+    ],
+    "display_answer": "バーター",
+    "reading": "バーター",
+    "slash_index": 10,
+    "genre": "芸術・エンタメ",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (芸術・エンタメ（中級以上）)",
+    "note": "バーター\nです。\nバーターは、問題文にあるようにテレビの業界用語で、売れていない芸能人を売れている芸能人とセットで出演させることを言います。\nバーターは、テレビ側と事務所側どちらにもメリットがある仕組みになっています。\nテレビ側のメリット：...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_芸術_2_805",
+    "question": "妻に歌手の森高千里を持つ、/ドラマ『救命病棟24時』第1シリーズや『ひとつ屋根の下』の主演で知られる俳優は誰でしょう？",
+    "answers": [
+      "江口洋介"
+    ],
+    "display_answer": "江口洋介",
+    "reading": "江口洋介",
+    "slash_index": 13,
+    "genre": "芸術・エンタメ",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (芸術・エンタメ（中級以上）)",
+    "note": "江口洋介（えぐちようすけ）\nです。\n江口洋介は、1972年生まれの東京都出身の俳優です。\n1987年に映画『湘南爆走族』で主人公・江口洋助役に抜擢され有名になりました。\n代表作としてドラマ『救命病棟24時』第1シリーズや『ひとつ屋根の下』な...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_芸術_3_2986",
+    "question": "これまでに『華麗なる一族』や『半沢直樹』などの作品が放送された、/1956年より設けられているTBSのテレビドラマ枠は何でしょう？",
+    "answers": [
+      "『日曜劇場』"
+    ],
+    "display_answer": "『日曜劇場』",
+    "reading": "『日曜劇場』",
+    "slash_index": 32,
+    "genre": "芸術・エンタメ",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (芸術・エンタメ（中級以上）)",
+    "note": "『日曜劇場』\nです。\n『日曜劇場』はTBS系列で毎週日曜日の21時～22時の間に放送しているテレビドラマ放送枠およびその冠タイトルです。\n過去には『華麗なる一族』や『半沢直樹』などの社会現象になった作品も多数『日曜劇場』で放送されています。...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_芸術_4_6831",
+    "question": "テレビ番組『ズームイン！朝！！』の初代司会や、/30年以上にわたり『24時間テレビ』の総合司会を務めたことで知られる、現在はフリーで活動するアナウンサーは誰でしょう？",
+    "answers": [
+      "徳光和夫"
+    ],
+    "display_answer": "徳光和夫",
+    "reading": "徳光和夫",
+    "slash_index": 23,
+    "genre": "芸術・エンタメ",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (芸術・エンタメ（中級以上）)",
+    "note": "徳光和夫（とくみつかずお）\nです。\n徳光和夫さんは、元日本テレビのアナウンサーで現在はフリーで活動するアナウンサーです。\n問題文にあるようにテレビ番組『ズームイン！朝！！』の初代司会や、30年以上にわたり『24時間テレビ』の総合司会など人気...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_芸術_5_929",
+    "question": "藤咲彩音、相沢梨紗、古川未鈴ら9人からなる、代表曲に/『おつかれサマー!』『でんでんぱっしょん』などがあるアイドルグループは何でしょう？",
+    "answers": [
+      "でんぱ組.inc"
+    ],
+    "display_answer": "でんぱ組.inc",
+    "reading": "でんぱ組.inc",
+    "slash_index": 26,
+    "genre": "芸術・エンタメ",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (芸術・エンタメ（中級以上）)",
+    "note": "でんぱ組.inc(でんぱぐみインク）\nです。\nでんぱ組.incは、9人からなる女性アイドルグループです。\n現在のメンバー9人とその担当色は以下になります。\n古川未鈴（ふるかわみりん：赤（センター）\n相沢梨紗（あいざわりさ）：白（リーダー）\n...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_芸術_6_7000",
+    "question": "1997年の第54回ヴェネツィア国際映画祭の金獅子賞を獲得した、/余命わずかの妻との逃避行に出る孤独な刑事の姿を描く、北野武監督・ビートたけし主演の映画は何でしょう？",
+    "answers": [
+      "『HANA-BI』"
+    ],
+    "display_answer": "『HANA-BI』",
+    "reading": "『HANA-BI』",
+    "slash_index": 32,
+    "genre": "芸術・エンタメ",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (芸術・エンタメ（中級以上）)",
+    "note": "『HANA-BI』(はなび）\nです。\n『HANA-BI』は問題文にあるように余命わずかの妻との逃避行に出る孤独な刑事の姿を描く1998年公開の北野武監督・ビートたけし主演の映画です。\n第54回ヴェネツィア国際映画祭で金獅子賞を獲得した作品で...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_芸術_7_4844",
+    "question": "一般的な88鍵のピアノの鍵盤で最も高い音は、/イタリア音名でいうと何でしょう？",
+    "answers": [
+      "ド"
+    ],
+    "display_answer": "ド",
+    "reading": "ド",
+    "slash_index": 22,
+    "genre": "芸術・エンタメ",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (芸術・エンタメ（中級以上）)",
+    "note": "ド\n正解は「ド」です。\n一般的な88鍵のピアノの鍵盤で最も高い音は「ド」になります。\nちなみに88鍵のピアノの鍵盤で最も低い音は「ラ」になります。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_芸術_8_1000",
+    "question": "「ハンバーグマのグーグー」「どまんニャか」「出世大名家康くん」といえば、/いずれもどの都道府県のご当地キャラクターでしょう？",
+    "answers": [
+      "静岡県"
+    ],
+    "display_answer": "静岡県",
+    "reading": "静岡県",
+    "slash_index": 36,
+    "genre": "芸術・エンタメ",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (芸術・エンタメ（中級以上）)",
+    "note": "静岡県\nになります。\n「ハンバーグマのグーグー」「どまんニャか」「出世大名家康くん」はいずれも静岡県のご当地キャラクターです。\nハンバーグマのグーグー：静岡県西部を中心に活動しているキャラクター\n「食べよう!! ハンバーグの会」会長をつとめ...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_芸術_9_7441",
+    "question": "代表曲に『長崎の夜はむらさき』や『命くれない』があることや、/ノーベル製菓「のど黒飴」のCMに長年にわたり出演していることで知られる演歌歌手は誰でしょう？",
+    "answers": [
+      "瀬川瑛子"
+    ],
+    "display_answer": "瀬川瑛子",
+    "reading": "瀬川瑛子",
+    "slash_index": 30,
+    "genre": "芸術・エンタメ",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (芸術・エンタメ（中級以上）)",
+    "note": "瀬川瑛子（せがわえいこ）\nです。瀬川瑛子は問題文にあるように代表曲に『長崎の夜はむらさき』や『命くれない』などがある東京都出身の演歌歌手・女優です。\n2022年現在100枚のシングルを発売しております。\nまた、ノーベル製菓「のど黒飴」のCM...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_芸術_10_3504",
+    "question": "本名を嶋沢弘隆という、/『サザエさん』の磯野波平役や『名探偵コナン』の目暮警部役で知られる大沢事務所所属の声優は誰でしょう？",
+    "answers": [
+      "茶風林"
+    ],
+    "display_answer": "茶風林",
+    "reading": "茶風林",
+    "slash_index": 11,
+    "genre": "芸術・エンタメ",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (芸術・エンタメ（中級以上）)",
+    "note": "茶風林（ちゃふうりん）\nです。茶風林は埼玉県出身の声優、俳優、ナレーターです。\n声優としての活動では『サザエさん』の磯野波平役や『名探偵コナン』の目暮警部役の他、『ちびまる子ちゃん』の永沢くん役としても知られています。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_芸術_11_8573",
+    "question": "同業者である石ノ森章太郎と同じ1938年1月25日に生まれた、/『男おいどん』『宇宙海賊キャプテンハーロック』『銀河鉄道999』などの代表作がある漫画家は誰でしょう？",
+    "answers": [
+      "松本零士"
+    ],
+    "display_answer": "松本零士",
+    "reading": "松本零士",
+    "slash_index": 31,
+    "genre": "芸術・エンタメ",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (芸術・エンタメ（中級以上）)",
+    "note": "松本零士（まつもとれいじ）\n正解は、松本零士です。松本零士は問題文にあるように『男おいどん』『宇宙海賊キャプテンハーロック』『銀河鉄道999』などの代表作がある福岡県出身の漫画家です。\n1968年の初期は「松本あきら」のペンネームを使ってい...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_芸術_12_2780",
+    "question": "アニメ『ちびまる子ちゃん』で、/まる子のお母さんの下の名前は何でしょう？",
+    "answers": [
+      "すみれ"
+    ],
+    "display_answer": "すみれ",
+    "reading": "すみれ",
+    "slash_index": 15,
+    "genre": "芸術・エンタメ",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (芸術・エンタメ（中級以上）)",
+    "note": "すみれ\nです。『ちびまる子ちゃん』で登場する主人公まる子のお母さんの名前はすみれです。\nちなみにまる子ちゃんの家族の名前は以下になります。\n主人公：まる子\n姉：さきこ\n父：ひろし\n母：すみれ\n祖父：友蔵\n祖母：こたけ",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_芸術_13_8214",
+    "question": "ジャニーズグループ・Snow Manは、/現在何人のメンバーから構成されているでしょう？",
+    "answers": [
+      "9人"
+    ],
+    "display_answer": "9人",
+    "reading": "9人",
+    "slash_index": 20,
+    "genre": "芸術・エンタメ",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (芸術・エンタメ（中級以上）)",
+    "note": "9人\nです。\nSnow Manは、ジャニーズ事務所所属の男性アイドルです。\n現在9人のメンバーから構成されています。\n以下がSnow Manのメンバーとメンバーカラーになります。\n岩本照（いわもとひかる）：黄色　（リーダー）\n深澤辰哉（ふか...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_芸術_14_4258",
+    "question": "ニッポン放送の長寿番組『オールナイトニッポン/』で最長パーソナリティ在任期間の記録を持っている人物は誰でしょう？",
+    "answers": [
+      "岡村隆史"
+    ],
+    "display_answer": "岡村隆史",
+    "reading": "岡村隆史",
+    "slash_index": 22,
+    "genre": "芸術・エンタメ",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (芸術・エンタメ（中級以上）)",
+    "note": "岡村隆史（おかむらたかし）\nです。\nニッポン放送の『オールナイトニッポン』は1967年から始まったラジオの長寿番組です。現在は月曜日～金曜日の25:00～27：00に放送されています。\nその番組の中で最長のパーソナリティ在任期間の記録を持っ...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_芸術_15_6068",
+    "question": "アニメ『フランダースの犬』の舞台となったフランデレン地方がある、/ヨーロッパの国はどこでしょう？",
+    "answers": [
+      "ベルギー"
+    ],
+    "display_answer": "ベルギー",
+    "reading": "ベルギー",
+    "slash_index": 32,
+    "genre": "芸術・エンタメ",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (芸術・エンタメ（中級以上）)",
+    "note": "ベルギー\nです。\n『フランダースの犬』の舞台となったのはベルギーにあるフランデレン地方です。\n『フランダースの犬』は1975年の1月から放送された『世界名作劇場』の第1作目の作品です。\n心の優しい少年、ネロと老犬のパトラッシュのお話しです。...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_芸術_16_6703",
+    "question": "代表曲に、yanagiPにより作曲された『千年の独奏歌』などがある/、2006年にクリプトン・フューチャー・メディアから発売された日本初の男性ボーカロイドは何でしょう？",
+    "answers": [
+      "KAITO"
+    ],
+    "display_answer": "KAITO",
+    "reading": "KAITO",
+    "slash_index": 33,
+    "genre": "芸術・エンタメ",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (芸術・エンタメ（中級以上）)",
+    "note": "KAITO(カイト）\nです。\nKAITOは問題文にあるように2006年にクリプトン・フューチャー・メディアから発売された日本初の男性ボーカロイドのことです。\n当初は人気がなかったが、2007年頃に『初音ミク』が人気を博したころから売り上げが...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_芸術_17_4461",
+    "question": "クロード・フランソワの『コム・ダビチュード』を原曲とする、/のちにシド・ヴィシャスやエルビス・プレスリーにもカバーされた、フランク・シナトラの楽曲は何でしょう？",
+    "answers": [
+      "『マイ・ウェイ』"
+    ],
+    "display_answer": "『マイ・ウェイ』",
+    "reading": "『マイ・ウェイ』",
+    "slash_index": 29,
+    "genre": "芸術・エンタメ",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (芸術・エンタメ（中級以上）)",
+    "note": "『マイ・ウェイ』\nです。\n『マイ・ウェイ』は、アメリカの歌手フランク・シナトラの楽曲です。1969年に発売されました。\n後にシド・ヴィシャスやエルビス・プレスリーなどの多くの歌手によりカバーされて、カバーされた回数が史上第2位の曲でもありま...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_芸術_18_7428",
+    "question": "世界救世教の教祖・岡田茂吉のコレクションを元として1956年に開館した「熱海美術館」を前身とする、/尾形光琳の『紅白梅図屏風』などを所蔵していることで知られる静岡県の私立美術館は何でしょう？",
+    "answers": [
+      "MOA美術館"
+    ],
+    "display_answer": "MOA美術館",
+    "reading": "MOA美術館",
+    "slash_index": 49,
+    "genre": "芸術・エンタメ",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (芸術・エンタメ（中級以上）)",
+    "note": "MOA美術館\nです。\nMOA美術館は、静岡県熱海市にある美術館です。\n岡田茂吉のコレクションが基盤になっていて、国宝・重要文化財などの貴重な作品を多数収蔵しています。特に江戸時代の元禄文化を代表する尾形光琳の『紅白梅図屏風』が収蔵されている...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_芸術_19_8907",
+    "question": "アカデミー賞俳優部門最多の21回ノミネートという記録を持っている、/映画『クレイマー、クレイマー』や『プラダを着た悪魔』に出演したアメリカの女優は誰でしょう？",
+    "answers": [
+      "メリル・ストリープ"
+    ],
+    "display_answer": "メリル・ストリープ",
+    "reading": "メリル・ストリープ",
+    "slash_index": 33,
+    "genre": "芸術・エンタメ",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (芸術・エンタメ（中級以上）)",
+    "note": "メリル・ストリープ\nです。\nメリル・ストリープはアメリカの女優です。\n問題文にあるようにアカデミー賞俳優部門最多の21回ノミネートという記録を持っています。この記録は23年間破られなかった記録を更新しています。\nアメリカを代表する名女優です...",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "min_芸術_20_2632",
+    "question": "アニメ『おジャ魔女どれみ』『プリキュア』シリーズなどで原作者として表記されている、/東映アニメーションが用いる会社としての共同ペンネームは何でしょう？",
+    "answers": [
+      "東堂いづみ"
+    ],
+    "display_answer": "東堂いづみ",
+    "reading": "東堂いづみ",
+    "slash_index": 41,
+    "genre": "芸術・エンタメ",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "mininome (芸術・エンタメ（中級以上）)",
+    "note": "東堂いづみ（とうどういづみ）\nです。\n東堂いづみは東映アニメーションが用いる会社としての共同ペンネームです。\n最初に使われたのはアニメ『おジャ魔女どれみ』で、そのほか』『プリキュア』シリーズなどでこのペンネームが使われています。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "quizoo_ultra_1",
+    "question": "アメリカの1ドル紙幣の裏面に描かれている、/未完成のピラミッドの頂上にある「目」のことを何と呼ぶでしょう？",
+    "answers": [
+      "プロビデンスの目"
+    ],
+    "display_answer": "プロビデンスの目",
+    "reading": "ぷろびでんすのめ",
+    "slash_index": 21,
+    "genre": "生活・雑学",
+    "difficulty": "B",
+    "accuracy_rate": 45,
+    "source": "Quizoo (ウルトラクイズ機内ペーパー)",
+    "note": "神の全能の目を表す意匠。フリーメイソンの象徴とも。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "quizoo_ultra_2",
+    "question": "お寿司やおにぎりの具としても人気のサケ（鮭）は、/その身はサーモンピンクですが生物学的には何魚に分類されるでしょう？",
+    "answers": [
+      "白身魚"
+    ],
+    "display_answer": "白身魚",
+    "reading": "しろみざかな",
+    "slash_index": 24,
+    "genre": "自然科学",
+    "difficulty": "B",
+    "accuracy_rate": 45,
+    "source": "Quizoo (ウルトラクイズ機内ペーパー)",
+    "note": "筋肉中のミオグロビンが少ないため白身魚。オキアミのアスタキサンチンで赤くなる。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "quizoo_ultra_3",
+    "question": "有名な童謡『犬のおまわりさん』で、/迷子になって泣いている子猫ちゃんの名前は何でしょう？",
+    "answers": [
+      "わからない"
+    ],
+    "display_answer": "わからない",
+    "reading": "わからない",
+    "slash_index": 17,
+    "genre": "文学・ことば",
+    "difficulty": "B",
+    "accuracy_rate": 45,
+    "source": "Quizoo (ウルトラクイズ機内ペーパー)",
+    "note": "歌詞は「からすにきいてもわからない すずめにきいてもわからない」。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "quizoo_ultra_4",
+    "question": "楽譜の最初に書かれている「ト音記号」は、/あるアルファベットの文字がデザイン化されてできたものです。そのアルファベットは何でしょう？",
+    "answers": [
+      "G"
+    ],
+    "display_answer": "G",
+    "reading": "じー",
+    "slash_index": 20,
+    "genre": "芸術・エンタメ",
+    "difficulty": "B",
+    "accuracy_rate": 45,
+    "source": "Quizoo (ウルトラクイズ機内ペーパー)",
+    "note": "ト音＝G音（ソ）の位置を表すことから、Gの文字が変化して作られた。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "quizoo_ultra_5",
+    "question": "勝負事などで事前に申し合わせて負ける「八百長」の語源となった、/実在した店主「長兵衛」さんの職業は何だったでしょう？",
+    "answers": [
+      "八百屋"
+    ],
+    "display_answer": "八百屋",
+    "reading": "やおや",
+    "slash_index": 31,
+    "genre": "社会",
+    "difficulty": "C",
+    "accuracy_rate": 65,
+    "source": "Quizoo (ウルトラクイズ機内ペーパー)",
+    "note": "八百屋の長兵衛（八百長）が囲碁の勝負でわざと負けて機嫌をとっていた故事から。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "quizoo_ultra_6",
+    "question": "ペットボトル飲料の中で、/底の形が「花びら」のようにデコボコしているペタロイド形状のものは、主にどんな種類の飲み物でしょう？",
+    "answers": [
+      "炭酸飲料"
+    ],
+    "display_answer": "炭酸飲料",
+    "reading": "たんさんいんりょう",
+    "slash_index": 12,
+    "genre": "生活・雑学",
+    "difficulty": "C",
+    "accuracy_rate": 65,
+    "source": "Quizoo (ウルトラクイズ機内ペーパー)",
+    "note": "高い内圧に耐えられるよう、底面が球面の集合体（花びら状）になっている。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "quizoo_ultra_7",
+    "question": "太陽系の惑星の中で、/平均密度が水よりも低く、巨大なプールがあれば「水に浮かぶ」と言われている星はどれでしょう？",
+    "answers": [
+      "土星"
+    ],
+    "display_answer": "土星",
+    "reading": "どせい",
+    "slash_index": 10,
+    "genre": "自然科学",
+    "difficulty": "C",
+    "accuracy_rate": 65,
+    "source": "Quizoo (ウルトラクイズ機内ペーパー)",
+    "note": "土星の平均密度は約0.69 g/cm³で、水（1.0 g/cm³）より軽い。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "quizoo_ultra_8",
+    "question": "千円札の肖像としても知られる細菌学者・野口英世が、/1歳の時に大やけどを負ったのは何に落ちてしまったからでしょう？",
+    "answers": [
+      "囲炉裏"
+    ],
+    "display_answer": "囲炉裏",
+    "reading": "いろり",
+    "slash_index": 25,
+    "genre": "地理・歴史",
+    "difficulty": "B",
+    "accuracy_rate": 45,
+    "source": "Quizoo (ウルトラクイズ機内ペーパー)",
+    "note": "福島県の生家で囲炉裏に落ちて左手に大火傷を負った。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "quizoo_ultra_9",
+    "question": "ニューヨークの象徴「自由の女神像」は、/現在は緑色ですが、フランスから贈られて完成したばかりの時は何色だったでしょう？",
+    "answers": [
+      "銅色"
+    ],
+    "display_answer": "銅色",
+    "reading": "どういろ",
+    "slash_index": 19,
+    "genre": "地理・歴史",
+    "difficulty": "B",
+    "accuracy_rate": 45,
+    "source": "Quizoo (ウルトラクイズ機内ペーパー)",
+    "note": "表面が銅製のため元は赤茶色。酸化して緑青（ろくしょう）に覆われた。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "quizoo_ultra_10",
+    "question": "相撲の土俵は円形ですが、/オリンピック競技にもなっている「柔道」の試合場の形は何でしょう？",
+    "answers": [
+      "四角形"
+    ],
+    "display_answer": "四角形",
+    "reading": "しかくけい",
+    "slash_index": 12,
+    "genre": "スポーツ・趣味",
+    "difficulty": "C",
+    "accuracy_rate": 65,
+    "source": "Quizoo (ウルトラクイズ機内ペーパー)",
+    "note": "柔道の試合場は8〜10メートル四方の正方形（四角形）。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "seed_news_1",
+    "question": "2024年のノーベル平和賞を受賞した、/日本の被爆者らで構成される全国組織は何でしょう？",
+    "answers": [
+      "日本被団協",
+      "日本原水爆被害者団体協議会"
+    ],
+    "display_answer": "日本被団協",
+    "reading": "にほんひだんきょう",
+    "slash_index": 19,
+    "genre": "時事・社会",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "最新時事クイズ",
+    "note": "核兵器のない世界の実現に向けた長年の草の根活動が評価された。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "seed_news_2",
+    "question": "2024年パリオリンピックのブレイキン女子で、/初代金メダルに輝いた日本のダンサーは誰でしょう？",
+    "answers": [
+      "AMI",
+      "アミ",
+      "湯浅亜実"
+    ],
+    "display_answer": "AMI",
+    "reading": "あみ",
+    "slash_index": 23,
+    "genre": "時事・スポーツ",
+    "difficulty": "A",
+    "accuracy_rate": 50,
+    "source": "最新時事クイズ",
+    "note": "本名は湯浅亜実。パリ五輪の新競技ブレイキンで初代女王に。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "seed_news_3",
+    "question": "2024年7月に発行された日本の新千円札の肖像に採用された、/「近代日本医学の父」と称される細菌学者は誰でしょう？",
+    "answers": [
+      "北里柴三郎",
+      "きたざとしばさぶろう"
+    ],
+    "display_answer": "北里柴三郎",
+    "reading": "きたざとしばさぶろう",
+    "slash_index": 30,
+    "genre": "時事・社会",
+    "difficulty": "B",
+    "accuracy_rate": 50,
+    "source": "最新時事クイズ",
+    "note": "破傷風菌の純粋培養や血清療法の確立で知られる。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "seed_news_4",
+    "question": "2024年7月に発行された新一万円札の肖像に採用された、/「日本資本主義の父」と呼ばれる実業家は誰でしょう？",
+    "answers": [
+      "渋沢栄一",
+      "しぶさわえいいち"
+    ],
+    "display_answer": "渋沢栄一",
+    "reading": "しぶさわえいいち",
+    "slash_index": 28,
+    "genre": "時事・社会",
+    "difficulty": "C",
+    "accuracy_rate": 50,
+    "source": "最新時事クイズ",
+    "note": "第一国立銀行をはじめ約500もの企業の設立に関わった。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "seed_news_5",
+    "question": "MLBにおいて、日本人選手として史上初めてシーズン50本塁打50盗塁の/「50-50」を達成したドジャースの選手は誰でしょう？",
+    "answers": [
+      "大谷翔平",
+      "おおたにしょうへい"
+    ],
+    "display_answer": "大谷翔平",
+    "reading": "おおたにしょうへい",
+    "slash_index": 35,
+    "genre": "時事・スポーツ",
+    "difficulty": "C",
+    "accuracy_rate": 50,
+    "source": "最新時事クイズ",
+    "note": "2024年シーズンに前人未到の54本塁打・59盗塁を記録。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  },
+  {
+    "id": "seed_news_6",
+    "question": "生成AIブームの火付け役となった「ChatGPT」を/開発・提供しているアメリカの人工知能研究所は何でしょう？",
+    "answers": [
+      "OpenAI",
+      "オープンAI"
+    ],
+    "display_answer": "OpenAI",
+    "reading": "おーぷんえーあい",
+    "slash_index": 26,
+    "genre": "時事・IT",
+    "difficulty": "B",
+    "accuracy_rate": 50,
+    "source": "最新時事クイズ",
+    "note": "サム・アルトマンらがCEOを務める米国のAI研究企業。",
+    "stats": {
+      "attempts": 0,
+      "corrects": 0,
+      "avg_push_char": 0,
+      "last_played": null
+    }
+  }
+]

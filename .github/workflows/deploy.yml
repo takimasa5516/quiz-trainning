@@ -1,0 +1,60 @@
+# GitHub Pages への自動ビルド・デプロイ定義
+name: Deploy to GitHub Pages
+
+on:
+  # main ブランチへのプッシュ時に自動実行
+  push:
+    branches: ['main']
+  # GitHub Actions タブからの手動実行も許可
+  workflow_dispatch:
+
+# GitHub Pages デプロイに必要なトークン権限の設定
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# 同時デプロイの競合を防ぐための並列制御（進行中のデプロイはキャンセルせず待機）
+concurrency:
+  group: 'pages'
+  cancel-in-progress: false
+
+jobs:
+  # ビルド＆型チェックジョブ
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: リポジトリのチェックアウト
+        uses: actions/checkout@v4
+
+      - name: Node.js 環境のセットアップ
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: 依存パッケージのインストール
+        run: npm ci
+
+      - name: 型チェックと本番ビルドの実行
+        run: npm run build
+
+      - name: GitHub Pages の構成
+        uses: actions/configure-pages@v5
+
+      - name: ビルド成果物（dist）のアップロード
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: './dist'
+
+  # デプロイジョブ
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: GitHub Pages へデプロイ
+        id: deployment
+        uses: actions/deploy-pages@v4
